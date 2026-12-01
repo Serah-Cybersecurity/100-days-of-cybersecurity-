@@ -1,0 +1,8 @@
+timestamp_utc,computer,record_id,event_id,actor,target,group,source_ip,logon_id,outcome,review_required,review_reason,context_note
+2026-11-30T09:00:00Z,NS-DC-01,3001,4720,NORTHSTAR\provisioning.admin,NORTHSTAR\j.lee,,,,success,True,Account creation event requires provisioning authorization check,Synthetic user account creation
+2026-11-30T09:02:00Z,NS-DC-01,3002,4722,NORTHSTAR\provisioning.admin,NORTHSTAR\j.lee,,,,success,True,Account enablement event requires lifecycle verification,Synthetic user account enabled
+2026-11-30T09:05:00Z,NS-DC-01,3003,4728,NORTHSTAR\it.admin,NORTHSTAR\j.lee,Finance-Approvers,,0x7A1,success,True,Global security group addition requires privileged/group change review,Synthetic member added to global security group
+2026-11-30T09:10:00Z,NS-WKS-014,3004,4624,,NORTHSTAR\j.lee,,192.0.2.25,0x7A1,success,False,,Synthetic successful logon record
+2026-11-30T09:15:00Z,NS-DC-01,3005,4729,NORTHSTAR\it.admin,NORTHSTAR\j.lee,Finance-Approvers,,0x7A1,success,True,Global security group removal requires change-window review,Synthetic member removed from global security group
+2026-11-30T09:20:00Z,NS-DC-01,3006,4740,,NORTHSTAR\reporting.svc,,,,success,True,Account lockout warrants authentication failure/service-impact check,Synthetic account lockout
+2026-11-30T09:25:00Z,NS-DC-01,3007,4767,NORTHSTAR\identity.admin,NORTHSTAR\reporting.svc,,,,success,True,Account unlock event requires operator authorization verification,Synthetic account unlock

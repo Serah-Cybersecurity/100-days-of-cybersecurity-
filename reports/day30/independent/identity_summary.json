@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0-independent",
+  "synthetic_training_only": true,
+  "total_valid_records": 13,
+  "total_invalid_records": 1,
+  "analyst_review_count": 8,
+  "event_id_counts": {
+    "4624": 3,
+    "4625": 2,
+    "4720": 1,
+    "4722": 1,
+    "4728": 1,
+    "4729": 1,
+    "4732": 1,
+    "4733": 1,
+    "4740": 1,
+    "4767": 1
+  },
+  "computer_counts": {
+    "NS-APP-04": 5,
+    "NS-AUTH-02": 8
+  },
+  "outcome_counts": {
+    "failure": 2,
+    "informational": 1,
+    "success": 10
+  },
+  "duplicate_host_record_ids": [],
+  "cross_host_logon_id_observations": {
+    "0x910": [
+      "NS-APP-04",
+      "NS-AUTH-02"
+    ]
+  },
+  "review_queue": [
+    {
+      "timestamp_utc": "2026-12-01T08:00:00Z",
+      "computer": "NS-AUTH-02",
+      "record_id": 5001,
+      "duplicate_host_record_id": false,
+      "event_id": 4720,
+      "actor": "NORTHSTAR\\iam.ops",
+      "target": "NORTHSTAR\\m.patel",
+      "group": null,
+      "review_reason": "Account creation requires provisioning authorization check"
+    },
+    {
+      "timestamp_utc": "2026-12-01T08:03:00Z",
+      "computer": "NS-AUTH-02",
+      "record_id": 5002,
+      "duplicate_host_record_id": false,
+      "event_id": 4722,
+      "actor": "NORTHSTAR\\iam.ops",
+      "target": "NORTHSTAR\\m.patel",
+      "group": null,
+      "review_reason": "Account enablement requires lifecycle verification"
+    },
+    {
+      "timestamp_utc": "2026-12-01T08:05:00Z",
+      "computer": "NS-AUTH-02",
+      "record_id": 5003,
+      "duplicate_host_record_id": false,
+      "event_id": 4728,
+      "actor": "NORTHSTAR\\sec.admin",
+      "target": "NORTHSTAR\\m.patel",
+      "group": "Deployment-Operators",
+      "review_reason": "Global group addition requires privileged/group change review; After-hours/unscheduled context noted for analyst review"
+    },
+    {
+      "timestamp_utc": "2026-12-01T08:20:00Z",
+      "computer": "NS-AUTH-02",
+      "record_id": 5006,
+      "duplicate_host_record_id": false,
+      "event_id": 4740,
+      "actor": null,
+      "target": "NORTHSTAR\\batch.runner",
+      "group": null,
+      "review_reason": "Account lockout warrants authentication failure/service-impact check"
+    },
+    {
+      "timestamp_utc": "2026-12-01T08:25:00Z",
+      "computer": "NS-AUTH-02",
+      "record_id": 5007,
+      "duplicate_host_record_id": false,
+      "event_id": 4767,
+      "actor": "NORTHSTAR\\helpdesk.lead",
+      "target": "NORTHSTAR\\batch.runner",
+      "group": null,
+      "review_reason": "Account unlock requires operator authorization verification"
+    },
+    {
+      "timestamp_utc": "2026-12-01T08:40:00Z",
+      "computer": "NS-AUTH-02",
+      "record_id": 5009,
+      "duplicate_host_record_id": false,
+      "event_id": 4729,
+      "actor": "NORTHSTAR\\sec.admin",
+      "target": "NORTHSTAR\\m.patel",
+      "group": "Deployment-Operators",
+      "review_reason": "Global group removal requires change-window verification"
+    },
+    {
+      "timestamp_utc": "2026-12-01T08:45:00Z",
+      "computer": "NS-APP-04",
+      "record_id": 5010,
+      "duplicate_host_record_id": false,
+      "event_id": 4732,
+      "actor": "NORTHSTAR\\local.ops",
+      "target": "NORTHSTAR\\m.patel",
+      "group": "Administrators",
+      "review_reason": "Local group addition requires host privilege review"
+    },
+    {
+      "timestamp_utc": "2026-12-01T08:50:00Z",
+      "computer": "NS-APP-04",
+      "record_id": 5011,
+      "duplicate_host_record_id": false,
+      "event_id": 4733,
+      "actor": "NORTHSTAR\\local.ops",
+      "target": "NORTHSTAR\\m.patel",
+      "group": "Administrators",
+      "review_reason": "Local group removal requires host change verification"
+    }
+  ],
+  "scope_notes": [
+    "Synthetic audit dataset only; does not represent live Windows Security XML or a confirmed incident.",
+    "Analyst review flags indicate category or context triage priority and do not prove malicious activity.",
+    "Duplicate (computer, record_id) values flag log-integrity/ingestion anomalies for review rather than silent drops."
+  ]
+}

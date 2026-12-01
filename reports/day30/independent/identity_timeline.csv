@@ -1,0 +1,14 @@
+timestamp_utc,computer,record_id,duplicate_host_record_id,event_id,actor,target,group,source_ip,logon_id,outcome,review_required,review_reason,context_note
+2026-12-01T08:00:00Z,NS-AUTH-02,5001,False,4720,NORTHSTAR\iam.ops,NORTHSTAR\m.patel,,,,success,True,Account creation requires provisioning authorization check,Provisioned external contractor account for scheduled onboarding
+2026-12-01T08:03:00Z,NS-AUTH-02,5002,False,4722,NORTHSTAR\iam.ops,NORTHSTAR\m.patel,,,,success,True,Account enablement requires lifecycle verification,Enabled contractor account after ticket verification
+2026-12-01T08:05:00Z,NS-AUTH-02,5003,False,4728,NORTHSTAR\sec.admin,NORTHSTAR\m.patel,Deployment-Operators,,0x910,success,True,Global group addition requires privileged/group change review; After-hours/unscheduled context noted for analyst review,Added contractor to Deployment-Operators during after-hours window
+2026-12-01T08:12:00Z,NS-APP-04,5004,False,4624,,NORTHSTAR\m.patel,,198.51.100.44,0x910,success,False,,Network logon observed on NS-APP-04
+2026-12-01T08:14:00Z,NS-AUTH-02,5004,False,4625,,NORTHSTAR\m.patel,,198.51.100.44,0x911,failure,False,,Failed authentication attempt with duplicate host record_id 5004 for testing
+2026-12-01T08:18:00Z,NS-APP-04,5005,False,4625,,NORTHSTAR\batch.runner,,203.0.113.19,0x912,failure,False,,Repeated bad credentials against batch service identity
+2026-12-01T08:20:00Z,NS-AUTH-02,5006,False,4740,,NORTHSTAR\batch.runner,,,,success,True,Account lockout warrants authentication failure/service-impact check,Service account locked out after threshold failures
+2026-12-01T08:25:00Z,NS-AUTH-02,5007,False,4767,NORTHSTAR\helpdesk.lead,NORTHSTAR\batch.runner,,,,success,True,Account unlock requires operator authorization verification,Unlocked batch service account after operator check
+2026-12-01T08:30:00Z,NS-APP-04,5008,False,4624,,NORTHSTAR\batch.runner,,203.0.113.19,0x913,success,False,,Resumed batch job logon after unlock
+2026-12-01T08:40:00Z,NS-AUTH-02,5009,False,4729,NORTHSTAR\sec.admin,NORTHSTAR\m.patel,Deployment-Operators,,0x914,success,True,Global group removal requires change-window verification,Removed temporary group membership at end of window
+2026-12-01T08:45:00Z,NS-APP-04,5010,False,4732,NORTHSTAR\local.ops,NORTHSTAR\m.patel,Administrators,,0x915,success,True,Local group addition requires host privilege review,Local group membership change logged on NS-APP-04
+2026-12-01T08:50:00Z,NS-APP-04,5011,False,4733,NORTHSTAR\local.ops,NORTHSTAR\m.patel,Administrators,,0x915,success,True,Local group removal requires host change verification,Removed account from local group after maintenance
+2026-12-01T08:55:00Z,NS-AUTH-02,5012,False,4624,,NORTHSTAR\audit.reader,,198.51.100.10,0x916,informational,False,,Routine read-only audit check logon
