@@ -1,0 +1,1 @@
+{"event_id": "MR-D34-EV-009", "event_time": "2026-12-13T13:19:00Z", "ingestion_time": "2026-12-13T13:19:07Z", "host_asset_id": "MR-ASSET-017", "hostname": "MR-WKS-017", "event_type": "file_created", "file_path": "C:\\ProgramData\\MeridianRetail\\upgrades\\bundle-017.pkg", "process_id": "MR-PROC-502", "session_id": "MR-SES-202", "hash_status": "unverified_in_log"}

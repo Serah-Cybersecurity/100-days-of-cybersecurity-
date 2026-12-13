@@ -1,0 +1,2 @@
+{"event_id": "MR-D34-EV-010", "event_time": "2026-12-13T13:02:00Z", "ingestion_time": "2026-12-13T13:02:02Z", "host_asset_id": "MR-ASSET-017", "hostname": "MR-WKS-017", "event_type": "sensor_heartbeat", "agent_id": "edr-agent-mr-017", "status": "healthy"}
+{"event_id": "MR-D34-EV-011", "event_time": "2026-12-13T13:21:00Z", "ingestion_time": "2026-12-13T13:21:45Z", "host_asset_id": "MR-ASSET-017", "hostname": "MR-WKS-017", "event_type": "sensor_warning", "agent_id": "edr-agent-mr-017", "status": "degraded_visibility", "detail": "Delayed event batching on workstation agent"}

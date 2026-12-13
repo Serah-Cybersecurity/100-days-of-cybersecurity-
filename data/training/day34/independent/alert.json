@@ -1,0 +1,25 @@
+{
+  "alert_id": "MR-ALERT-034-B",
+  "case_id": "MR-CASE-034-B",
+  "detection_name": "Valid Account Privilege Change Followed by Workstation Activity",
+  "attack_technique": "T1078 / T1078.003",
+  "severity": "medium_high_review",
+  "status": "new",
+  "window_utc": "2026-12-13T13:00:00Z/2026-12-13T14:30:00Z",
+  "host_asset_id": "MR-ASSET-017",
+  "hostname": "MR-WKS-017",
+  "host_ip": "192.0.2.17",
+  "identities_in_scope": [
+    "it-support-17",
+    "admin-ops-04",
+    "svc-device-update"
+  ],
+  "evidence_ids": [
+    "MR-D34-EV-001",
+    "MR-D34-EV-002",
+    "MR-D34-EV-005",
+    "MR-D34-EV-007",
+    "MR-D34-EV-009"
+  ],
+  "context_note": "Informal helpdesk note mentioned a planned workstation upgrade; no authoritative change record verified in SOC telemetry."
+}
