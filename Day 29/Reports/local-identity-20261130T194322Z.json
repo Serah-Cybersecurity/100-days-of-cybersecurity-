@@ -1,0 +1,225 @@
+{
+    "schema_version":  "1.0",
+    "collector_version":  "1.0",
+    "collected_at_utc":  "2026-11-30T19:43:22.1816574Z",
+    "sections":  [
+                     {
+                         "section":  "local_users",
+                         "status":  "SUCCESS",
+                         "item_count":  7,
+                         "data":  [
+                                      {
+                                          "name":  "Admin",
+                                          "enabled":  true,
+                                          "last_logon":  "2026-11-30T11:35:13.1406309Z",
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-1000"
+                                      },
+                                      {
+                                          "name":  "Administrator",
+                                          "enabled":  false,
+                                          "last_logon":  null,
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-500"
+                                      },
+                                      {
+                                          "name":  "DefaultAccount",
+                                          "enabled":  false,
+                                          "last_logon":  null,
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-503"
+                                      },
+                                      {
+                                          "name":  "Guest",
+                                          "enabled":  false,
+                                          "last_logon":  null,
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-501"
+                                      },
+                                      {
+                                          "name":  "Mungai",
+                                          "enabled":  true,
+                                          "last_logon":  "2026-11-20T11:06:42.5343808Z",
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-1004"
+                                      },
+                                      {
+                                          "name":  "WDAGUtilityAccount",
+                                          "enabled":  false,
+                                          "last_logon":  null,
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-504"
+                                      },
+                                      {
+                                          "name":  "WsiAccount",
+                                          "enabled":  false,
+                                          "last_logon":  "2025-07-18T13:58:13.4279113Z",
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-1003"
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "local_groups",
+                         "status":  "SUCCESS",
+                         "item_count":  24,
+                         "data":  [
+                                      {
+                                          "name":  "CodexSandboxUsers",
+                                          "description":  "Codex sandbox internal group (managed)",
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-1009"
+                                      },
+                                      {
+                                          "name":  "docker-users",
+                                          "description":  "Members of this group can access features exposed by the Docker Desktop service (such as Windows Containers and the Hyper-V backend).",
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-1005"
+                                      },
+                                      {
+                                          "name":  "Access Control Assistance Operators",
+                                          "description":  "Members of this group can remotely query authorization attributes and permissions for resources on this computer.",
+                                          "sid":  "S-1-5-32-579"
+                                      },
+                                      {
+                                          "name":  "Administrators",
+                                          "description":  "Administrators have complete and unrestricted access to the computer/domain",
+                                          "sid":  "S-1-5-32-544"
+                                      },
+                                      {
+                                          "name":  "Agent Users",
+                                          "description":  "Members of this group are non-human agentic users.",
+                                          "sid":  "S-1-5-32-586"
+                                      },
+                                      {
+                                          "name":  "Backup Operators",
+                                          "description":  "Backup Operators can override security restrictions for the sole purpose of backing up or restoring files",
+                                          "sid":  "S-1-5-32-551"
+                                      },
+                                      {
+                                          "name":  "Cryptographic Operators",
+                                          "description":  "Members are authorized to perform cryptographic operations.",
+                                          "sid":  "S-1-5-32-569"
+                                      },
+                                      {
+                                          "name":  "Device Owners",
+                                          "description":  "Members of this group can change system-wide settings.",
+                                          "sid":  "S-1-5-32-583"
+                                      },
+                                      {
+                                          "name":  "Distributed COM Users",
+                                          "description":  "Members are allowed to launch, activate and use Distributed COM objects on this machine.",
+                                          "sid":  "S-1-5-32-562"
+                                      },
+                                      {
+                                          "name":  "Event Log Readers",
+                                          "description":  "Members of this group can read event logs from local machine",
+                                          "sid":  "S-1-5-32-573"
+                                      },
+                                      {
+                                          "name":  "Guests",
+                                          "description":  "Guests have the same access as members of the Users group by default, except for the Guest account which is further restricted",
+                                          "sid":  "S-1-5-32-546"
+                                      },
+                                      {
+                                          "name":  "Hyper-V Administrators",
+                                          "description":  "Members of this group have complete and unrestricted access to all features of Hyper-V.",
+                                          "sid":  "S-1-5-32-578"
+                                      },
+                                      {
+                                          "name":  "IIS_IUSRS",
+                                          "description":  "Built-in group used by Internet Information Services.",
+                                          "sid":  "S-1-5-32-568"
+                                      },
+                                      {
+                                          "name":  "Network Configuration Operators",
+                                          "description":  "Members in this group can have some administrative privileges to manage configuration of networking features",
+                                          "sid":  "S-1-5-32-556"
+                                      },
+                                      {
+                                          "name":  "OpenSSH Users",
+                                          "description":  "Members of this group may connect to this computer using SSH.",
+                                          "sid":  "S-1-5-32-585"
+                                      },
+                                      {
+                                          "name":  "Performance Log Users",
+                                          "description":  "Members of this group may schedule logging of performance counters, enable trace providers, and collect event traces both locally and via remote access to this computer",
+                                          "sid":  "S-1-5-32-559"
+                                      },
+                                      {
+                                          "name":  "Performance Monitor Users",
+                                          "description":  "Members of this group can access performance counter data locally and remotely",
+                                          "sid":  "S-1-5-32-558"
+                                      },
+                                      {
+                                          "name":  "Power Users",
+                                          "description":  "Power Users are included for backwards compatibility and possess limited administrative powers",
+                                          "sid":  "S-1-5-32-547"
+                                      },
+                                      {
+                                          "name":  "Remote Desktop Users",
+                                          "description":  "Members in this group are granted the right to logon remotely",
+                                          "sid":  "S-1-5-32-555"
+                                      },
+                                      {
+                                          "name":  "Remote Management Users",
+                                          "description":  "Members of this group can access WMI resources over management protocols (such as WS-Management via the Windows Remote Management service). This applies only to WMI namespaces that grant access to the user.",
+                                          "sid":  "S-1-5-32-580"
+                                      },
+                                      {
+                                          "name":  "Replicator",
+                                          "description":  "Supports file replication in a domain",
+                                          "sid":  "S-1-5-32-552"
+                                      },
+                                      {
+                                          "name":  "System Managed Accounts Group",
+                                          "description":  "Members of this group are managed by the system.",
+                                          "sid":  "S-1-5-32-581"
+                                      },
+                                      {
+                                          "name":  "User Mode Hardware Operators",
+                                          "description":  "Members of this group may operate hardware from user mode.",
+                                          "sid":  "S-1-5-32-584"
+                                      },
+                                      {
+                                          "name":  "Users",
+                                          "description":  "Users are prevented from making accidental or intentional system-wide changes and can run most applications",
+                                          "sid":  "S-1-5-32-545"
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "administrators_members",
+                         "status":  "SUCCESS",
+                         "item_count":  3,
+                         "data":  [
+                                      {
+                                          "name":  "MY-BABY\\Admin",
+                                          "object_class":  "User",
+                                          "principal_source":  "Local",
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-1000"
+                                      },
+                                      {
+                                          "name":  "MY-BABY\\Administrator",
+                                          "object_class":  "User",
+                                          "principal_source":  "Local",
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-500"
+                                      },
+                                      {
+                                          "name":  "MY-BABY\\Mungai",
+                                          "object_class":  "User",
+                                          "principal_source":  "Local",
+                                          "sid":  "S-1-5-21-786214722-1588873433-4062199642-1004"
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "computer_domain_status",
+                         "status":  "SUCCESS",
+                         "item_count":  1,
+                         "data":  [
+                                      {
+                                          "computer_name":  "MY-BABY",
+                                          "part_of_domain":  false,
+                                          "domain":  "WORKGROUP",
+                                          "workgroup":  "WORKGROUP"
+                                      }
+                                  ],
+                         "error":  null
+                     }
+                 ]
+}

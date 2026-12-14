@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "alert_id": "ALT-20261205-0088",
+  "case_id": "CASE-032-LABC",
+  "source_system": "northstar_soc_alerter_v2",
+  "rule_name": "Outbound TLS Connection After Scripted Helper Execution",
+  "severity": "medium",
+  "event_time": "2026-12-05T09:12:06Z",
+  "ingestion_time": "2026-12-05T09:12:11Z",
+  "host": {
+    "asset_id": "ASSET-208",
+    "hostname": "NS-WKS-208",
+    "ip_address": "192.0.2.208"
+  },
+  "user": {
+    "id": "USER-208",
+    "name": "fin.ops2"
+  },
+  "related_event_ids": [
+    "PROC-308-002",
+    "CONN-308-003",
+    "FLOW-308-001"
+  ],
+  "provenance": {
+    "record_origin": "synthetic_lab_c"
+  }
+}

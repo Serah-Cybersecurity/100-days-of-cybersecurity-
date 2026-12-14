@@ -1,0 +1,11 @@
+﻿# Decision Log — NS-CASE-034-001
+
+- **Alert Validation:** Validated synthetic alert `NS-D34-001` (*Privileged Identity Change Followed by Endpoint Activity*) under case `NS-CASE-034-001` (`ASSET-034` / `NS-WKS-034`, identity `svc-maint`, source `EDR_SIMULATED`, `evidence_ids`: `D34-E001`, `D34-E003`, `D34-E005`, `D34-E006`, `D34-E007`).
+- **Initial Scope:** Investigation window `08:45–10:00 UTC` (`2026-12-08`) across identity, endpoint, network, file, and sensor-health training records.
+- **Hypotheses:** Hypothesis A (Concerning: unauthorized identity change enabling unauthorized activity) vs. Hypothesis B (Benign: planned maintenance temporarily changing permissions, starting an inventory process, and contacting an expected service).
+- **Evidence Reviewed:** Reviewed `D34-E001` through `D34-E013` plus the duplicate `D34-E006` line; normalized `+00:00` and `Z` timestamps to UTC while preserving ingestion timestamps.
+- **Data-Quality Findings:** Caught late arrival (`D34-E006` at `09:12:00Z` ingested `09:16:40Z`; `D34-E003` at `09:05:00Z` ingested `09:17:00Z`), duplicate record (`D34-E006`), PID reuse (`pid: 4200` across `PROC-034-B` and `PROC-034-C`), unverified change approval (`CHG-034-TRAINING`), sensor `partial_visibility` (`D34-E013`), cross-sensor network alignment (`D34-E006` and `D34-E009`), and duplicate-like file records (`D34-E007` and `D34-E011`).
+- **Findings & Limitations:** Observed group change, service logon, process chain (`PROC-034-A` -> `PROC-034-B`), `443` TCP connection/flow/DNS context, and `inventory-report.dat` (`not_determined`); did not establish unauthorized change, compromise, malicious destination, data transfer, malicious file, human control, hidden activity during sensor gap, or confirmed incident.
+- **Disposition:** Keep open as `Inconclusive` and escalate for authorised review.
+- **Confidence & Potential Impact:** Moderate confidence that the synthetic sequence occurred as represented; low confidence that underlying purpose or authorisation is established. Potentially significant impact due to sensitive group change; actual business impact not established.
+- **Next Steps:** Request authorized verification of `CHG-034-TRAINING`, `svc-maint` purpose/ownership, maintenance schedule, `ASSET-034` inventory, identity/process/sensor records, network destination context, and sensor gap details.

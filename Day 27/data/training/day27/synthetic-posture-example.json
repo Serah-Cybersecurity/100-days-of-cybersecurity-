@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "baseline_assessment": "day27-learning-baseline-v1",
+  "collected_at_utc": "2026-11-29T14:55:00.0000000Z",
+  "asset": {
+    "label": "synthetic-training-device",
+    "operating_system": {
+      "collection_status": "success",
+      "caption": "Microsoft Windows 11 Pro",
+      "version": "10.0.26300",
+      "build_number": "26300"
+    }
+  },
+  "controls": {
+    "defender": {
+      "collection_status": "success",
+      "antivirus_enabled": false,
+      "real_time_protection_enabled": false,
+      "running_mode": "Passive",
+      "signature_last_updated": null
+    },
+    "firewall_profiles": [
+      {
+        "name": "Domain",
+        "enabled": true,
+        "default_inbound_action": "Block",
+        "default_outbound_action": "Allow"
+      },
+      {
+        "name": "Private",
+        "enabled": true,
+        "default_inbound_action": "Block",
+        "default_outbound_action": "Allow"
+      },
+      {
+        "name": "Public",
+        "enabled": false,
+        "default_inbound_action": "Block",
+        "default_outbound_action": "Allow"
+      }
+    ],
+    "uac": {
+      "collection_status": "error",
+      "error_type": "SecurityException",
+      "message": "Simulated registry access restriction"
+    }
+  },
+  "patch_inventory": [],
+  "limitations": [
+    "Synthetic training input created to validate PASS, FAIL, REVIEW, and UNKNOWN states."
+  ]
+}

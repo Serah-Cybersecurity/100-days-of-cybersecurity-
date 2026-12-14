@@ -1,0 +1,2 @@
+{"event_id":"D34-E009","event_time":"2026-12-08T09:12:02Z","ingestion_time":"2026-12-08T09:12:15Z","host_asset_id":"ASSET-034","hostname":"NS-WKS-034","event_type":"connection_observation","flow_id":"FLOW-034-A","source_ip":"192.0.2.34","destination_ip":"203.0.113.44","destination_port":443,"protocol":"TCP"}
+{"event_id":"D34-E010","event_time":"2026-12-08T09:11:45Z","ingestion_time":"2026-12-08T09:12:01Z","host_asset_id":"ASSET-034","hostname":"NS-WKS-034","event_type":"dns_observation","dns_id":"DNS-034-A","query_name":"updates.example.test","resolved_ip":"203.0.113.44"}

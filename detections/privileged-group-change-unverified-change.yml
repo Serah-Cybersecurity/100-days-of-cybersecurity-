@@ -1,0 +1,22 @@
+﻿title: Privileged Group Membership Addition Without Approved Change Reference
+id: 8b4f2c1a-7d3e-4b90-9a12-3c5e7f9a1024
+status: experimental
+description: Detects additions to sensitive security groups where change approval context is missing or unverified.
+author: Security Engineering Lab
+date: 2026/12/14
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID:
+      - 4732
+      - 4728
+      - 4756
+  condition: selection
+falsepositives:
+  - Authorized administrative changes where change ticket metadata was not yet enriched into the event
+level: medium
+tags:
+  - attack.persistence
+  - attack.t1098

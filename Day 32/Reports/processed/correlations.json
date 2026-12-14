@@ -1,0 +1,118 @@
+[
+  {
+    "correlation_id": "CORR-032-001",
+    "left_event_id": "EDR-032-001",
+    "right_event_id": "EDR-032-002",
+    "relationship": "parent_process_entity_to_child_process",
+    "match_type": "exact_synthetic_entity_reference",
+    "matching_fields": [
+      "process.entity_id == process.parent_entity_id"
+    ],
+    "child_process_entity_id": "PROC-032-B",
+    "time_window_seconds": 10.0,
+    "time_difference_seconds": 2.0,
+    "confidence": "supported_but_not_conclusive",
+    "limitations": [
+      "relies on synthetic process entity linkage"
+    ]
+  },
+  {
+    "correlation_id": "CORR-032-002",
+    "left_event_id": "EDR-032-003",
+    "right_event_id": "NET-032-001",
+    "relationship": "endpoint_connection_matches_network_flow",
+    "match_type": "exact_tuple_and_bounded_time",
+    "matching_fields": [
+      "source_ip",
+      "source_port",
+      "destination_ip",
+      "destination_port",
+      "protocol"
+    ],
+    "time_window_seconds": 10.0,
+    "time_difference_seconds": 1.0,
+    "confidence": "supported_but_not_conclusive",
+    "limitations": [
+      "network record does not identify the process",
+      "source host attribution is based on IP mapping",
+      "clock accuracy has not been independently verified"
+    ]
+  },
+  {
+    "correlation_id": "CORR-032-003",
+    "left_event_id": "DNS-032-001",
+    "right_event_id": "NET-032-001",
+    "relationship": "dns_answer_matches_network_flow_destination",
+    "match_type": "approximate_answer_and_bounded_time",
+    "matching_fields": [
+      "dns.answers",
+      "network.destination_ip"
+    ],
+    "same_client_ip": true,
+    "time_window_seconds": 10.0,
+    "time_difference_seconds": 3.0,
+    "confidence": "approximate_contextual_only",
+    "limitations": [
+      "approximate link; shared IPs or DNS caching can mislead"
+    ]
+  },
+  {
+    "correlation_id": "CORR-032-004",
+    "left_event_id": "ID-032-001",
+    "right_event_id": "EDR-032-001",
+    "relationship": "earlier_user_logon_context_for_endpoint_event",
+    "match_type": "contextual_asset_user_and_preceding_time",
+    "matching_fields": [
+      "host.asset_id",
+      "user.id"
+    ],
+    "confidence": "contextual_only",
+    "limitations": [
+      "contextual session link only"
+    ]
+  },
+  {
+    "correlation_id": "CORR-032-005",
+    "left_event_id": "ID-032-001",
+    "right_event_id": "EDR-032-002",
+    "relationship": "earlier_user_logon_context_for_endpoint_event",
+    "match_type": "contextual_asset_user_and_preceding_time",
+    "matching_fields": [
+      "host.asset_id",
+      "user.id"
+    ],
+    "confidence": "contextual_only",
+    "limitations": [
+      "contextual session link only"
+    ]
+  },
+  {
+    "correlation_id": "CORR-032-006",
+    "left_event_id": "ID-032-001",
+    "right_event_id": "EDR-032-003",
+    "relationship": "earlier_user_logon_context_for_endpoint_event",
+    "match_type": "contextual_asset_user_and_preceding_time",
+    "matching_fields": [
+      "host.asset_id",
+      "user.id"
+    ],
+    "confidence": "contextual_only",
+    "limitations": [
+      "contextual session link only"
+    ]
+  },
+  {
+    "correlation_id": "CORR-032-007",
+    "left_event_id": "HEALTH-032-001",
+    "right_event_id": "NET-032-001",
+    "relationship": "sensor_heartbeat_shares_sensor_id",
+    "match_type": "exact_synthetic_sensor_reference",
+    "matching_fields": [
+      "sensor_id"
+    ],
+    "confidence": "supported_but_not_conclusive",
+    "limitations": [
+      "single heartbeat does not prove uninterrupted collection"
+    ]
+  }
+]

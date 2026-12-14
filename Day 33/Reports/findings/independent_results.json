@@ -1,0 +1,84 @@
+{
+  "rule_id": "NS-D33-B01",
+  "input_file": "data\\training\\day33\\independent_events.jsonl",
+  "valid_record_count": 11,
+  "quarantined_record_count": 2,
+  "candidate_count": 3,
+  "candidates": [
+    {
+      "candidate_id": "CAND-B001",
+      "rule_id": "NS-D33-B01",
+      "conclusion": "NOT_DETERMINED",
+      "source_event_ids": [
+        "IND-B01",
+        "PROC-B01",
+        "NET-B01"
+      ],
+      "elapsed_seconds_from_identity": 420.0,
+      "network_ingestion_lag_seconds": 1680.0,
+      "matched_keys": {
+        "host.asset_id": "WKS-B101",
+        "user.id": "usr-b401",
+        "group.name": "Tier1-Admins",
+        "process.entity_id": "pent-b-9001",
+        "network.destination.ip": "203.0.113.50",
+        "network.destination.port": 8443
+      },
+      "match_explanation": "Identity IND-B01 added usr-b401 to Tier1-Admins on WKS-B101; process PROC-B01 (pent-b-9001) started after identity and network NET-B01 connected to 203.0.113.50:8443 within 420s (window: 600s)."
+    },
+    {
+      "candidate_id": "CAND-B002",
+      "rule_id": "NS-D33-B01",
+      "conclusion": "NOT_DETERMINED",
+      "source_event_ids": [
+        "IND-B01",
+        "PROC-B03",
+        "NET-B03"
+      ],
+      "elapsed_seconds_from_identity": 360.0,
+      "network_ingestion_lag_seconds": 1.0,
+      "matched_keys": {
+        "host.asset_id": "WKS-B101",
+        "user.id": "usr-b401",
+        "group.name": "Tier1-Admins",
+        "process.entity_id": "pent-b-9999",
+        "network.destination.ip": "192.0.2.15",
+        "network.destination.port": 443
+      },
+      "match_explanation": "Identity IND-B01 added usr-b401 to Tier1-Admins on WKS-B101; process PROC-B03 (pent-b-9999) started after identity and network NET-B03 connected to 192.0.2.15:443 within 360s (window: 600s)."
+    },
+    {
+      "candidate_id": "CAND-B003",
+      "rule_id": "NS-D33-B01",
+      "conclusion": "NOT_DETERMINED",
+      "source_event_ids": [
+        "IND-B02",
+        "PROC-B02",
+        "NET-B02"
+      ],
+      "elapsed_seconds_from_identity": 300.0,
+      "network_ingestion_lag_seconds": 2.0,
+      "matched_keys": {
+        "host.asset_id": "SRV-B204",
+        "user.id": "usr-b409",
+        "group.name": "Tier1-Admins",
+        "process.entity_id": "pent-b-9002",
+        "network.destination.ip": "198.51.100.88",
+        "network.destination.port": 443
+      },
+      "match_explanation": "Identity IND-B02 added usr-b409 to Tier1-Admins on SRV-B204; process PROC-B02 (pent-b-9002) started after identity and network NET-B02 connected to 198.51.100.88:443 within 300s (window: 600s)."
+    }
+  ],
+  "quarantined": [
+    {
+      "line": 4,
+      "reason": "Duplicate event_id: IND-B01",
+      "raw": "{\"event_id\": \"IND-B01\", \"source\": \"SYNTHETIC_IAM\", \"event_type\": \"identity.sensitive_group_added\", \"event_time\": \"2026-12-02T08:00:00Z\", \"ingestion_time\": \"2026-12-02T08:01:00Z\", \"host\": {\"asset_id\": \"WKS-B101\", \"name\": \"ns-lap-101\"}, \"user\": {\"id\": \"usr-b401\"}, \"group\": {\"name\": \"Tier1-Admins\"}, \"scenario\": \"duplicate_event_id\"}"
+    },
+    {
+      "line": 10,
+      "reason": "Incomplete network record: missing process.entity_id (INCONCLUSIVE correlation)",
+      "raw": "{\"event_id\": \"NET-B04\", \"source\": \"SYNTHETIC_NET\", \"event_type\": \"network.connection\", \"event_time\": \"2026-12-02T08:08:00Z\", \"ingestion_time\": \"2026-12-02T08:08:02Z\", \"host\": {\"asset_id\": \"WKS-B101\", \"name\": \"ns-lap-101\"}, \"user\": {\"id\": \"usr-b401\"}, \"process\": {\"pid\": 7410, \"name\": \"ops-runner.exe\"}, \"network\": {\"destination\": {\"ip\": \"198.51.100.200\", \"port\": 443}}, \"scenario\": \"incomplete_missing_process_entity_id\"}"
+    }
+  ]
+}

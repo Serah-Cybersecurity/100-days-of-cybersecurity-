@@ -1,0 +1,127 @@
+{
+  "case_id": "NS-EDR-032",
+  "dataset_type": "synthetic_training_data",
+  "source_input": "data\\training\\day31\\independent_endpoint_events.jsonl",
+  "valid_record_count": 11,
+  "invalid_record_count": 2,
+  "event_type_counts": {
+    "sensor_health": 2,
+    "process_creation": 5,
+    "network_connection": 2,
+    "file_observation": 2
+  },
+  "unique_hosts": [
+    "NS-SRV-032",
+    "NS-WKS-032"
+  ],
+  "endpoint_profiles": [
+    {
+      "host_id": "NS-SRV-032",
+      "os_observed": [
+        "Linux"
+      ],
+      "users_observed": [
+        "root",
+        "svc_backup"
+      ],
+      "valid_event_count": 5,
+      "human_review_event_count": 3
+    },
+    {
+      "host_id": "NS-WKS-032",
+      "os_observed": [
+        "Windows"
+      ],
+      "users_observed": [
+        "jdoe"
+      ],
+      "valid_event_count": 6,
+      "human_review_event_count": 4
+    }
+  ],
+  "time_window_utc": {
+    "earliest": "2026-12-01T09:00:00Z",
+    "latest": "2026-12-01T09:10:00Z"
+  },
+  "network_observation_count": 2,
+  "process_observation_count": 5,
+  "human_review_count": 7,
+  "process_relationships": [
+    {
+      "host_id": "NS-WKS-032",
+      "event_id": "EVT-032-002",
+      "timestamp_utc": "2026-12-01T09:01:00Z",
+      "process_guid": "PROC-3201",
+      "process_name": "explorer.exe",
+      "parent_process_guid": null,
+      "parent_process_name": null
+    },
+    {
+      "host_id": "NS-WKS-032",
+      "event_id": "EVT-032-003",
+      "timestamp_utc": "2026-12-01T09:02:30Z",
+      "process_guid": "PROC-3202",
+      "process_name": "powershell.exe",
+      "parent_process_guid": "PROC-3201",
+      "parent_process_name": "explorer.exe"
+    },
+    {
+      "host_id": "NS-WKS-032",
+      "event_id": "EVT-032-004",
+      "timestamp_utc": "2026-12-01T09:03:00Z",
+      "process_guid": "PROC-3203",
+      "process_name": "curl.exe",
+      "parent_process_guid": "PROC-3202",
+      "parent_process_name": "powershell.exe"
+    },
+    {
+      "host_id": "NS-SRV-032",
+      "event_id": "EVT-032-008",
+      "timestamp_utc": "2026-12-01T09:07:00Z",
+      "process_guid": "PROC-3210",
+      "process_name": "systemd",
+      "parent_process_guid": null,
+      "parent_process_name": null
+    },
+    {
+      "host_id": "NS-SRV-032",
+      "event_id": "EVT-032-009",
+      "timestamp_utc": "2026-12-01T09:08:00Z",
+      "process_guid": "PROC-3211",
+      "process_name": "rsync",
+      "parent_process_guid": "PROC-3210",
+      "parent_process_name": "systemd"
+    }
+  ],
+  "network_observations": [
+    {
+      "host_id": "NS-WKS-032",
+      "event_id": "EVT-032-005",
+      "timestamp_utc": "2026-12-01T09:04:00Z",
+      "process_guid": "PROC-3203",
+      "process_name": "curl.exe",
+      "user": "jdoe",
+      "destination_ip": "198.51.100.42",
+      "destination_port": 8443
+    },
+    {
+      "host_id": "NS-SRV-032",
+      "event_id": "EVT-032-010",
+      "timestamp_utc": "2026-12-01T09:09:00Z",
+      "process_guid": "PROC-3211",
+      "process_name": "rsync",
+      "user": "svc_backup",
+      "destination_ip": "203.0.113.55",
+      "destination_port": 22
+    }
+  ],
+  "analyst_review_required": true,
+  "maliciousness_verdict": "not_determined",
+  "limitations": [
+    "Synthetic training data only",
+    "No real EDR platform or live host telemetry was used",
+    "No external threat-intelligence verdict was supplied",
+    "Human review flags indicate triage ambiguity rather than confirmed maliciousness",
+    "The dataset may not represent complete endpoint activity"
+  ]
+}

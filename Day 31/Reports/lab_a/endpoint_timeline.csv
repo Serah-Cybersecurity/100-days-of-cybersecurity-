@@ -1,0 +1,7 @@
+timestamp_utc,host_id,os,source_type,event_type,event_id,process_guid,parent_process_guid,process_name,user,destination_ip,destination_port,observation
+2026-11-30T09:00:00Z,NS-WKS-031,Windows,EDR_SIMULATED,process_creation,EVT-031-001,PROC-001,,explorer.exe,analyst01,,,Fictional user-session process observation.
+2026-11-30T09:01:00Z,NS-WKS-031,Windows,EDR_SIMULATED,process_creation,EVT-031-002,PROC-002,PROC-001,updater.exe,analyst01,,,Fictional application updater process observation.
+2026-11-30T09:01:20Z,NS-WKS-031,Windows,EDR_SIMULATED,process_creation,EVT-031-003,PROC-003,PROC-002,helper.exe,analyst01,,,Fictional helper process observation.
+2026-11-30T09:02:00Z,NS-WKS-031,Windows,EDR_SIMULATED,network_connection,EVT-031-004,PROC-003,PROC-002,helper.exe,analyst01,203.0.113.20,443,Synthetic network connection record using a documentation IP address.
+2026-11-30T09:03:00Z,NS-WKS-031,Windows,EDR_SIMULATED,file_observation,EVT-031-005,PROC-003,PROC-002,helper.exe,analyst01,,,Fictional file-related observation; no file verdict is supplied.
+2026-11-30T09:04:00Z,NS-WKS-031,Windows,EDR_SIMULATED,sensor_health,EVT-031-006,,,,,,,Synthetic sensor-health heartbeat recorded.

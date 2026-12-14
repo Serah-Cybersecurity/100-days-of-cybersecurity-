@@ -1,0 +1,4 @@
+﻿=== Sysmon Event ID 1 ===
+
+=== Security Event ID 4688 ===
+

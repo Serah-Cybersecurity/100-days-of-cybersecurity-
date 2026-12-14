@@ -1,0 +1,22 @@
+{
+  "baseline_id": "day27-learning-baseline-v1",
+  "title": "Windows Endpoint Learning Baseline",
+  "scope": "Personal Windows training workstation",
+  "version": "1.0",
+  "checks": {
+    "defender_antivirus_enabled": true,
+    "defender_realtime_protection_enabled": true,
+    "firewall_domain_enabled": true,
+    "firewall_private_enabled": true,
+    "firewall_public_enabled": true,
+    "uac_enable_lua": 1,
+    "uac_secure_desktop": 1
+  },
+  "limitations": [
+    "This is an educational baseline, not an official Microsoft or CIS benchmark.",
+    "Defender checks require review when another approved antivirus provider is active.",
+    "Firewall profile state does not prove that all firewall rules are appropriate.",
+    "UAC values must be interpreted in the context of device policy.",
+    "Patch compliance is not assessed by this baseline."
+  ]
+}

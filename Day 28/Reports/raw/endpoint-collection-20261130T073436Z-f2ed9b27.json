@@ -1,0 +1,321 @@
+{
+    "schema_version":  "1.0",
+    "collector_version":  "1.0.0",
+    "collection_id":  "1636e97d-89d3-48e2-971a-c7d85ff1c832",
+    "collected_at_utc":  "2026-11-30T07:34:36.7131291Z",
+    "computer_name":  "MY-BABY",
+    "powershell_version":  "5.1.26100.9818",
+    "sections":  [
+                     {
+                         "section":  "operating_system",
+                         "status":  "SUCCESS",
+                         "collected_at_utc":  "2026-11-30T07:34:32.2981553Z",
+                         "item_count":  1,
+                         "data":  [
+                                      {
+                                          "Caption":  "Microsoft Windows 11 Pro Education",
+                                          "Version":  "10.0.26300",
+                                          "BuildNumber":  "26300",
+                                          "OSArchitecture":  "64-bit",
+                                          "LastBootUpTime":  "\/Date(1795796736064)\/"
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "security_services",
+                         "status":  "SUCCESS",
+                         "collected_at_utc":  "2026-11-30T07:34:32.5385705Z",
+                         "item_count":  3,
+                         "data":  [
+                                      {
+                                          "Name":  "mpssvc",
+                                          "State":  "Running",
+                                          "StartMode":  "Auto"
+                                      },
+                                      {
+                                          "Name":  "WinDefend",
+                                          "State":  "Running",
+                                          "StartMode":  "Auto"
+                                      },
+                                      {
+                                          "Name":  "wuauserv",
+                                          "State":  "Stopped",
+                                          "StartMode":  "Manual"
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "firewall_profiles",
+                         "status":  "SUCCESS",
+                         "collected_at_utc":  "2026-11-30T07:34:33.8673318Z",
+                         "item_count":  3,
+                         "data":  [
+                                      {
+                                          "Name":  "Domain",
+                                          "Enabled":  1,
+                                          "DefaultInboundAction":  0,
+                                          "DefaultOutboundAction":  0
+                                      },
+                                      {
+                                          "Name":  "Private",
+                                          "Enabled":  1,
+                                          "DefaultInboundAction":  0,
+                                          "DefaultOutboundAction":  0
+                                      },
+                                      {
+                                          "Name":  "Public",
+                                          "Enabled":  1,
+                                          "DefaultInboundAction":  0,
+                                          "DefaultOutboundAction":  0
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "defender_status",
+                         "status":  "SUCCESS",
+                         "collected_at_utc":  "2026-11-30T07:34:36.3143511Z",
+                         "item_count":  1,
+                         "data":  [
+                                      {
+                                          "AMServiceEnabled":  true,
+                                          "AntivirusEnabled":  true,
+                                          "RealTimeProtectionEnabled":  true,
+                                          "AntivirusSignatureLastUpdated":  "\/Date(1795999993000)\/"
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "security_events",
+                         "status":  "ERROR",
+                         "collected_at_utc":  "2026-11-30T07:34:36.5187005Z",
+                         "item_count":  0,
+                         "data":  [
+
+                                  ],
+                         "error":  "No events were found that match the specified selection criteria."
+                     },
+                     {
+                         "section":  "system_events",
+                         "status":  "SUCCESS",
+                         "collected_at_utc":  "2026-11-30T07:34:36.6256580Z",
+                         "item_count":  30,
+                         "data":  [
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:26:26.5579348Z",
+                                          "Id":  158,
+                                          "ProviderName":  "Microsoft-Windows-Time-Service",
+                                          "RecordId":  118753,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:12:05.0848291Z",
+                                          "Id":  15,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118752,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:12:02.9271017Z",
+                                          "Id":  17,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118751,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:12:02.9270952Z",
+                                          "Id":  14,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118750,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:09:22.5425392Z",
+                                          "Id":  158,
+                                          "ProviderName":  "Microsoft-Windows-Time-Service",
+                                          "RecordId":  118749,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:07:12.3060024Z",
+                                          "Id":  15,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118748,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:58.6546357Z",
+                                          "Id":  17,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118747,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:58.6546330Z",
+                                          "Id":  14,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118746,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:58.6543454Z",
+                                          "Id":  15,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118745,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:56.5117791Z",
+                                          "Id":  17,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118744,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:56.5117749Z",
+                                          "Id":  14,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118743,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:56.5109361Z",
+                                          "Id":  17,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118742,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:56.5109319Z",
+                                          "Id":  15,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118741,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:56.5091953Z",
+                                          "Id":  17,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118740,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:56.5091923Z",
+                                          "Id":  14,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118739,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:56.5089029Z",
+                                          "Id":  15,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118738,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:54.3419081Z",
+                                          "Id":  17,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118737,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:54.3419022Z",
+                                          "Id":  14,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118736,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:54.3407641Z",
+                                          "Id":  17,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118735,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:54.3407598Z",
+                                          "Id":  15,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118734,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:54.3362544Z",
+                                          "Id":  17,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118733,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:04:54.3362510Z",
+                                          "Id":  14,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118732,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:03:49.7403525Z",
+                                          "Id":  15,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118731,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:03:38.4619303Z",
+                                          "Id":  2,
+                                          "ProviderName":  "Microsoft-Windows-IsolatedUserMode",
+                                          "RecordId":  118730,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:01:18.8354142Z",
+                                          "Id":  17,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118729,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:01:18.8354117Z",
+                                          "Id":  14,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118728,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:01:18.8215157Z",
+                                          "Id":  15,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118727,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:01:18.8197693Z",
+                                          "Id":  17,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118726,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:01:18.8197666Z",
+                                          "Id":  14,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118725,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T06:59:54.9464890Z",
+                                          "Id":  19,
+                                          "ProviderName":  "Microsoft-Windows-WindowsUpdateClient",
+                                          "RecordId":  118724,
+                                          "LogName":  "System"
+                                      }
+                                  ],
+                         "error":  null
+                     }
+                 ]
+}

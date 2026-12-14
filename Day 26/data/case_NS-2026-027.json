@@ -1,0 +1,78 @@
+{
+  "case_id": "NS-2026-027",
+  "title": "Off-Hours Service Utility Alert ALT-NS-2026-027 on NS-WKS-022",
+  "status": "Open",
+  "priority": "P3",
+  "created_at_utc": "2026-11-27T02:20:00Z",
+  "updated_at_utc": "2026-11-27T02:25:00Z",
+  "owner": "analyst01",
+  "source": {
+    "system": "Synthetic SOC Alert Queue",
+    "alert_id": "ALT-NS-2026-027",
+    "received_at_utc": "2026-11-27T02:18:00Z"
+  },
+  "summary": "Synthetic alert ALT-NS-2026-027 reported off-hours utility activity involving account svc_test02 on workstation NS-WKS-022 with incomplete telemetry attached.",
+  "affected_assets": [
+    "NS-WKS-022"
+  ],
+  "entities": {
+    "accounts": [
+      "svc_test02"
+    ],
+    "logon_ids": [
+      "0x8B2"
+    ],
+    "process_guids": [
+      "{TRAINING-PROC-027}"
+    ],
+    "ip_addresses": [
+      "198.51.100.27"
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "EV-027-001",
+      "description": "Synthetic alert summary payload for ALT-NS-2026-027 referencing NS-WKS-022 and svc_test02 at 2026-11-27T02:15:00Z",
+      "path": "data/training/day26/case_NS-2026-027.json",
+      "type": "synthetic_alert_record",
+      "is_original": true,
+      "collected_at_utc": "2026-11-27T02:20:00Z",
+      "limitations": "Synthetic training alert record only; lacks full command line, parent process chain, and network connection logs."
+    },
+    {
+      "evidence_id": "EV-027-002",
+      "description": "Initial shift triage log note capturing alert metadata and missing telemetry gaps for NS-2026-027",
+      "path": "reports/day26/handover_NS-2026-027.md",
+      "type": "triage_handover_note",
+      "is_original": false,
+      "collected_at_utc": "2026-11-27T02:25:00Z",
+      "limitations": "Derived analyst summary of synthetic training data; does not add independent raw endpoint or identity logs."
+    }
+  ],
+  "observations": [
+    "Alert ALT-NS-2026-027 was received at 2026-11-27T02:18:00Z referencing an event at 2026-11-27T02:15:00Z on workstation NS-WKS-022 under account svc_test02.",
+    "The initial alert record includes synthetic identifiers logon_id 0x8B2, process_guid {TRAINING-PROC-027}, and documentation IP 198.51.100.27.",
+    "No full command line, parent process hierarchy, or corroborating authentication/network logs are attached in the initial record."
+  ],
+  "hypotheses": [
+    "An authorized scheduled maintenance job or automated testing script executed under svc_test02 during off-hours without an updated maintenance calendar entry.",
+    "An unauthorized user or script executed activity using svc_test02 on NS-WKS-022 without prior approval."
+  ],
+  "findings": [],
+  "decisions": [
+    "Decision: Assign Priority P3 and keep status Open pending log and owner verification | Reason: Single-host synthetic alert with no confirmed unauthorized access or multi-host spread, but off-hours timing and incomplete telemetry warrant verification | Timestamp: 2026-11-27T02:25:00Z | Analyst: analyst01"
+  ],
+  "next_actions": [
+    "Query Windows Security and Sysmon logs around 2026-11-27T02:15:00Z on NS-WKS-022 for logon 0x8B2, account svc_test02, and process {TRAINING-PROC-027}.",
+    "Check with the system/service owner whether scheduled maintenance or automated testing ran under svc_test02 near 02:15Z.",
+    "Search authentication and endpoint logs across other hosts for svc_test02 and 198.51.100.27 to assess scope."
+  ],
+  "escalation": {
+    "required": false,
+    "reason": "No confirmed compromise, privilege abuse, or multi-host impact is established yet; escalate if log review reveals unauthorized access or lateral movement."
+  },
+  "limitations": [
+    "Completely synthetic training scenario using fictional identifiers and RFC 5737 documentation address 198.51.100.27; not a real incident.",
+    "Incomplete initial telemetry cannot prove benign authorization or malicious compromise, and no historical baseline for svc_test02 or NS-WKS-022 is included."
+  ]
+}

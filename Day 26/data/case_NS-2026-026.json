@@ -1,0 +1,66 @@
+{
+  "case_id": "NS-2026-026",
+  "title": "Synthetic Endpoint & Auth Triage Case NS-2026-026 on NS-WKS-014",
+  "status": "Open",
+  "priority": "P3",
+  "created_at_utc": "2026-11-27T09:00:00Z",
+  "updated_at_utc": "2026-11-27T09:05:00Z",
+  "owner": "analyst01",
+  "source": {
+    "system": "Synthetic Endpoint Telemetry Feed",
+    "alert_id": "ALT-NS-2026-026",
+    "received_at_utc": "2026-11-27T09:00:30Z"
+  },
+  "summary": "Synthetic training case record for structured case validation and triage workflow practice.",
+  "affected_assets": [
+    "NS-WKS-014"
+  ],
+  "entities": {
+    "accounts": [
+      "analyst01"
+    ],
+    "logon_ids": [
+      "0x4A1",
+      "0x4A2"
+    ],
+    "process_guids": [
+      "{TRAINING-PROC-001}"
+    ],
+    "ip_addresses": [
+      "192.0.2.44",
+      "203.0.113.20"
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "EV-026-001",
+      "description": "Synthetic training endpoint event log sample for NS-2026-026",
+      "path": "data/training/day25_endpoint_events.jsonl",
+      "type": "jsonl_log",
+      "is_original": true,
+      "collected_at_utc": "2026-11-27T09:01:00Z",
+      "limitations": "Synthetic training dataset with RFC 5737 documentation IPs and placeholder GUIDs; lacks full native event fields."
+    }
+  ],
+  "observations": [
+    "Case record initialized from synthetic training alert ALT-NS-2026-026 referencing host NS-WKS-014 and account analyst01."
+  ],
+  "hypotheses": [
+    "Activity may reflect routine administrative/testing behavior or unverified session activity requiring baseline context."
+  ],
+  "findings": [],
+  "decisions": [
+    "Validate case JSON schema and semantics before drafting triage notes."
+  ],
+  "next_actions": [
+    "Run validate_case.py against valid and invalid test inputs and check exit codes."
+  ],
+  "escalation": {
+    "required": false,
+    "reason": "No confirmed unauthorized access or high-severity impact established in initial synthetic record."
+  },
+  "limitations": [
+    "Completely synthetic training data; not a real organization, user, or security incident.",
+    "Initial validator checks syntax, core structure, and allowed status/priority/UTC timestamp rules only."
+  ]
+}

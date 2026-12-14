@@ -1,0 +1,1 @@
+{"schema_version":"1.0","source":"sensor_health_simulator","event_id":"HEALTH-032-001","event_type":"sensor_heartbeat","event_time":"2026-12-02T10:00:10Z","ingestion_time":"2026-12-02T10:00:11Z","host":{"asset_id":"ASSET-032","hostname":"NS-WKS-032"},"sensor":{"sensor_id":"SENSOR-032-A","status":"healthy"},"provenance":{"record_origin":"synthetic"}}

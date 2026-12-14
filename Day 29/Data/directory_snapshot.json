@@ -1,0 +1,80 @@
+{
+"schema_version": "1.0",
+"dataset_id": "NORTHSTAR-TRAINING-029",
+"synthetic": true,
+"snapshot_time_utc": "2026-11-30T08:00:00Z",
+"domain": "northstar.example",
+"users": [
+{
+  "object_id": "U001",
+  "account_name": "j.smith",
+  "upn": "j.smith@northstar.example",
+  "sid": "S-1-5-21-100-200-300-1101",
+  "enabled": true,
+  "department": "Finance"
+},
+{
+  "object_id": "U002",
+  "account_name": "a.lee",
+  "upn": "a.lee@northstar.example",
+  "sid": "S-1-5-21-100-200-300-1102",
+  "enabled": true,
+  "department": "IT"
+},
+{
+  "object_id": "U003",
+  "account_name": "m.khan",
+  "upn": "m.khan@northstar.example",
+  "sid": "S-1-5-21-100-200-300-1103",
+  "enabled": false,
+  "department": "Finance"
+},
+{
+  "object_id": "U004",
+  "account_name": "r.patel",
+  "upn": "r.patel@northstar.example",
+  "sid": "S-1-5-21-100-200-300-1104",
+  "enabled": true,
+  "department": "HR"
+},
+{
+  "object_id": "U005",
+  "account_name": "svc.reports",
+  "upn": "svc.reports@northstar.example",
+  "sid": "S-1-5-21-100-200-300-1105",
+  "enabled": true,
+  "department": "IT"
+},
+{
+  "object_id": "U006",
+  "account_name": "j.smith.archive",
+  "upn": "j.smith@northstar.example",
+  "sid": "S-1-5-21-100-200-300-1106",
+  "enabled": false,
+  "department": "Former Staff"
+}
+],
+"groups": [
+{
+  "group_id": "G001",
+  "name": "Domain-Admins-Training",
+  "scope": "global",
+  "privileged": true,
+  "members": ["U002", "U003"]
+},
+{
+  "group_id": "G002",
+  "name": "Finance-Read",
+  "scope": "global",
+  "privileged": false,
+  "members": ["U001", "U003", "U999"]
+},
+{
+  "group_id": "G003",
+  "name": "Reporting-Service-Users",
+  "scope": "global",
+  "privileged": false,
+  "members": ["U005"]
+}
+]
+}
