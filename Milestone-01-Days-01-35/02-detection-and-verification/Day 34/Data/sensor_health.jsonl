@@ -1,0 +1,2 @@
+{"event_id":"D34-E012","event_time":"2026-12-08T09:06:00Z","ingestion_time":"2026-12-08T09:06:04Z","host_asset_id":"ASSET-034","hostname":"NS-WKS-034","event_type":"sensor_health","sensor":"endpoint-agent-simulated","status":"healthy"}
+{"event_id":"D34-E013","event_time":"2026-12-08T09:18:00Z","ingestion_time":"2026-12-08T09:18:30Z","host_asset_id":"ASSET-034","hostname":"NS-WKS-034","event_type":"sensor_health","sensor":"endpoint-agent-simulated","status":"partial_visibility","note":"Some telemetry unavailable during a short interval"}

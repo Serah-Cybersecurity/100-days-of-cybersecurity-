@@ -1,0 +1,13 @@
+﻿utc_event_time,ingestion_time_utc,event_id,observation,initial_interpretation
+09:00:00,09:00:04,D34-E001,svc-maint added to Workstation-Operators by ops-admin,Privilege-related change requires context
+09:02:00,09:02:05,D34-E002,Service-context logon for svc-maint (SESSION-MAINT-034),Establishes a session observation
+09:05:00,09:17:00,D34-E003,Change reference CHG-034-TRAINING recorded (scheduled),Approval not independently verified; arrived 12m after event_time
+09:06:00,09:06:04,D34-E012,endpoint-agent-simulated reports healthy,Positive visibility context at this time
+09:07:00,09:07:03,D34-E004,maint-agent.exe starts (PROC-034-A PID 4100),Process evidence
+09:09:00,09:09:03,D34-E005,inventory-check.exe starts (PROC-034-B PID 4200),Child process relationship under PROC-034-A
+09:11:45,09:12:01,D34-E010,DNS query updates.example.test -> 203.0.113.44 (DNS-034-A),Name-resolution context
+09:12:00,09:16:40,D34-E006,Process-associated connection PROC-034-B -> 203.0.113.44:443 TCP (duplicate ID in file),Network activity; arrived 4m40s late
+09:12:02,09:12:15,D34-E009,Network connection observation 192.0.2.34 -> 203.0.113.44:443 TCP (FLOW-034-A),Corroborating network record from different sensor perspective
+09:13:00,09:13:08,D34-E007 / D34-E011,File observation inventory-report.dat (verdict: not_determined),One underlying observation represented across two records
+09:14:00,09:14:03,D34-E008,report-viewer.exe starts (PROC-034-C PID 4200 analyst-local),Different process entity reuses PID 4200; do not join on PID alone
+09:18:00,09:18:30,D34-E013,endpoint-agent-simulated reports partial_visibility,Evidence gap; some telemetry unavailable during a short interval

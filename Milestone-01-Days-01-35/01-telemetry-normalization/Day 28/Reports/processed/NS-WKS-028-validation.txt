@@ -1,0 +1,14 @@
+Validation Target : C:\Users\Admin\OneDrive\Documentos\PORTFOLIO\100-days-of-cybersecurity\reports\day28\processed\NS-WKS-028-collection.json
+Validated At UTC  : 2026-11-30T13:12:04.1869949Z
+Validator ExitCode: 0
+SHA-256 Digest    : 02697F27F60304F565FA363920A3F95047559E8BEE53F1271494E772A69357AB
+Recorded SHA-256  : 02697F27F60304F565FA363920A3F95047559E8BEE53F1271494E772A69357AB
+SHA-256 Match     : True
+--- Lab B Schema Validator Output ---
+VALIDATION PASSED
+Collection ID : NS-WKS-028-c9e83518bde0
+Target Host   : NS-WKS-028 (synthetic_scenario_model_on_training_host)
+Probes        : 3
+- os_and_uptime: SUCCESS (1 records)
+- selected_services: SUCCESS (6 records)
+- recent_system_events: SUCCESS (25 records)

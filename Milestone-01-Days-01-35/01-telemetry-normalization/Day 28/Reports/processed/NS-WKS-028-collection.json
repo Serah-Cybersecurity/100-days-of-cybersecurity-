@@ -1,0 +1,267 @@
+{
+    "schema_version":  "1.0-labB",
+    "collector_version":  "2.0.0-labB",
+    "collection_id":  "NS-WKS-028-c9e83518bde0",
+    "collected_at_utc":  "2026-11-30T12:50:42.9020553Z",
+    "target_identifier":  "NS-WKS-028",
+    "data_origin":  "synthetic_scenario_model_on_training_host",
+    "lookback_hours":  12,
+    "max_system_events":  25,
+    "probes":  [
+                   {
+                       "probe_id":  "os_and_uptime",
+                       "status":  "SUCCESS",
+                       "probed_at_utc":  "2026-11-30T12:50:42.2525872Z",
+                       "record_count":  1,
+                       "records":  [
+                                       {
+                                           "os_caption":  "Microsoft Windows 11 Pro Education",
+                                           "os_version":  "10.0.26300",
+                                           "os_build_number":  "26300",
+                                           "os_architecture":  "64-bit",
+                                           "last_boot_utc":  "2026-11-30T11:26:15.8985110Z",
+                                           "calculated_at_utc":  "2026-11-30T12:50:42.3703637Z",
+                                           "uptime_days":  0.06,
+                                           "uptime_hours":  1.41,
+                                           "uptime_formatted":  "0d 1h 24m"
+                                       }
+                                   ],
+                       "error_message":  null
+                   },
+                   {
+                       "probe_id":  "selected_services",
+                       "status":  "SUCCESS",
+                       "probed_at_utc":  "2026-11-30T12:50:42.3946345Z",
+                       "record_count":  6,
+                       "records":  [
+                                       {
+                                           "service_name":  "WinDefend",
+                                           "display_name":  "Microsoft Defender Antivirus Service",
+                                           "state":  "Running",
+                                           "start_mode":  "Auto",
+                                           "present":  true
+                                       },
+                                       {
+                                           "service_name":  "mpssvc",
+                                           "display_name":  "Windows Defender Firewall",
+                                           "state":  "Running",
+                                           "start_mode":  "Auto",
+                                           "present":  true
+                                       },
+                                       {
+                                           "service_name":  "wuauserv",
+                                           "display_name":  "Windows Update",
+                                           "state":  "Stopped",
+                                           "start_mode":  "Manual",
+                                           "present":  true
+                                       },
+                                       {
+                                           "service_name":  "EventLog",
+                                           "display_name":  "Windows Event Log",
+                                           "state":  "Running",
+                                           "start_mode":  "Auto",
+                                           "present":  true
+                                       },
+                                       {
+                                           "service_name":  "Dnscache",
+                                           "display_name":  "DNS Client",
+                                           "state":  "Running",
+                                           "start_mode":  "Auto",
+                                           "present":  true
+                                       },
+                                       {
+                                           "service_name":  "LanmanWorkstation",
+                                           "display_name":  "Workstation",
+                                           "state":  "Running",
+                                           "start_mode":  "Auto",
+                                           "present":  true
+                                       }
+                                   ],
+                       "error_message":  null
+                   },
+                   {
+                       "probe_id":  "recent_system_events",
+                       "status":  "SUCCESS",
+                       "probed_at_utc":  "2026-11-30T12:50:42.8297939Z",
+                       "record_count":  25,
+                       "records":  [
+                                       {
+                                           "event_time_utc":  "2026-11-30T12:37:53.8454450Z",
+                                           "event_id":  158,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Time-Service",
+                                           "record_id":  118935
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T12:33:15.9144305Z",
+                                           "event_id":  16,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Kernel-General",
+                                           "record_id":  118934
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T12:20:49.8432002Z",
+                                           "event_id":  158,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Time-Service",
+                                           "record_id":  118933
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T12:07:28.3297295Z",
+                                           "event_id":  16,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Kernel-General",
+                                           "record_id":  118932
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T12:03:45.8295326Z",
+                                           "event_id":  158,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Time-Service",
+                                           "record_id":  118931
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:48:48.0057153Z",
+                                           "event_id":  10016,
+                                           "level_name":  "Warning",
+                                           "provider_name":  "Microsoft-Windows-DistributedCOM",
+                                           "record_id":  118930
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:46:54.5703020Z",
+                                           "event_id":  2,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-IsolatedUserMode",
+                                           "record_id":  118929
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:46:41.8183826Z",
+                                           "event_id":  158,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Time-Service",
+                                           "record_id":  118928
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:44:22.8912454Z",
+                                           "event_id":  16,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Kernel-General",
+                                           "record_id":  118927
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:43:49.3874689Z",
+                                           "event_id":  16,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Kernel-General",
+                                           "record_id":  118926
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:43:49.3838803Z",
+                                           "event_id":  16,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Kernel-General",
+                                           "record_id":  118925
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:43:49.3804407Z",
+                                           "event_id":  16,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Kernel-General",
+                                           "record_id":  118924
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:40:48.0728038Z",
+                                           "event_id":  7040,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Service Control Manager",
+                                           "record_id":  118923
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:38:35.8155990Z",
+                                           "event_id":  7040,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Service Control Manager",
+                                           "record_id":  118922
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:37:39.9756614Z",
+                                           "event_id":  19,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-WindowsUpdateClient",
+                                           "record_id":  118921
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:37:29.4031957Z",
+                                           "event_id":  43,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-WindowsUpdateClient",
+                                           "record_id":  118920
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:37:29.4031925Z",
+                                           "event_id":  44,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-WindowsUpdateClient",
+                                           "record_id":  118919
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:36:39.2164576Z",
+                                           "event_id":  10016,
+                                           "level_name":  "Warning",
+                                           "provider_name":  "Microsoft-Windows-DistributedCOM",
+                                           "record_id":  118918
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:36:39.2154580Z",
+                                           "event_id":  10016,
+                                           "level_name":  "Warning",
+                                           "provider_name":  "Microsoft-Windows-DistributedCOM",
+                                           "record_id":  118917
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:36:39.2144588Z",
+                                           "event_id":  10016,
+                                           "level_name":  "Warning",
+                                           "provider_name":  "Microsoft-Windows-DistributedCOM",
+                                           "record_id":  118916
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:36:39.2134034Z",
+                                           "event_id":  10016,
+                                           "level_name":  "Warning",
+                                           "provider_name":  "Microsoft-Windows-DistributedCOM",
+                                           "record_id":  118915
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:35:34.7411805Z",
+                                           "event_id":  1,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-IsolatedUserMode",
+                                           "record_id":  118914
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:35:34.7397375Z",
+                                           "event_id":  5,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-IsolatedUserMode",
+                                           "record_id":  118913
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:35:22.4385983Z",
+                                           "event_id":  16,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Kernel-General",
+                                           "record_id":  118912
+                                       },
+                                       {
+                                           "event_time_utc":  "2026-11-30T11:35:17.3529880Z",
+                                           "event_id":  16,
+                                           "level_name":  "Information",
+                                           "provider_name":  "Microsoft-Windows-Kernel-General",
+                                           "record_id":  118911
+                                       }
+                                   ],
+                       "error_message":  null
+                   }
+               ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "NORTHSTAR-TRAINING-029",
+  "synthetic": true,
+  "domain": "northstar.example",
+  "snapshot_time_utc": "2026-11-30T08:00:00Z",
+  "user_count": 6,
+  "group_count": 3,
+  "finding_count": 3,
+  "findings": [
+    {
+      "finding_type": "DUPLICATE_UPN",
+      "upn": "j.smith@northstar.example",
+      "affected_users": [
+        {
+          "object_id": "U001",
+          "account_name": "j.smith",
+          "enabled": true
+        },
+        {
+          "object_id": "U006",
+          "account_name": "j.smith.archive",
+          "enabled": false
+        }
+      ],
+      "detail": "UPN 'j.smith@northstar.example' is shared across 2 accounts in the synthetic snapshot."
+    },
+    {
+      "finding_type": "DISABLED_USER_IN_PRIVILEGED_GROUP",
+      "group_id": "G001",
+      "group_name": "Domain-Admins-Training",
+      "object_id": "U003",
+      "account_name": "m.khan",
+      "detail": "Disabled user 'm.khan' (U003) is listed in privileged group 'Domain-Admins-Training' (G001)."
+    },
+    {
+      "finding_type": "UNKNOWN_MEMBER_REFERENCE",
+      "group_id": "G002",
+      "group_name": "Finance-Read",
+      "member_id": "U999",
+      "detail": "Member ID 'U999' in group 'Finance-Read' (G002) does not match any user object_id."
+    }
+  ],
+  "analysis_note": "Synthetic training analysis only. Findings represent directory data-quality and access-governance review items requiring contextual investigation; they do not prove compromise."
+}

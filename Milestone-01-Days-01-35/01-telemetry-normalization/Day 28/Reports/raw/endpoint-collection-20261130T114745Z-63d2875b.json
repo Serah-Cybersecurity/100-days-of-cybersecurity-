@@ -1,0 +1,670 @@
+{
+    "schema_version":  "1.0",
+    "collector_version":  "1.0.0",
+    "collection_id":  "8970707c-f347-405b-8840-ab3a8444390d",
+    "collected_at_utc":  "2026-11-30T11:47:45.7171264Z",
+    "computer_name":  "MY-BABY",
+    "powershell_version":  "5.1.26100.9818",
+    "sections":  [
+                     {
+                         "section":  "operating_system",
+                         "status":  "SUCCESS",
+                         "collected_at_utc":  "2026-11-30T11:47:40.2241199Z",
+                         "item_count":  1,
+                         "data":  [
+                                      {
+                                          "Caption":  "Microsoft Windows 11 Pro Education",
+                                          "Version":  "10.0.26300",
+                                          "BuildNumber":  "26300",
+                                          "OSArchitecture":  "64-bit",
+                                          "LastBootUpTime":  "\/Date(1795796744340)\/"
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "security_services",
+                         "status":  "SUCCESS",
+                         "collected_at_utc":  "2026-11-30T11:47:40.7737100Z",
+                         "item_count":  3,
+                         "data":  [
+                                      {
+                                          "Name":  "mpssvc",
+                                          "State":  "Running",
+                                          "StartMode":  "Auto"
+                                      },
+                                      {
+                                          "Name":  "WinDefend",
+                                          "State":  "Running",
+                                          "StartMode":  "Auto"
+                                      },
+                                      {
+                                          "Name":  "wuauserv",
+                                          "State":  "Running",
+                                          "StartMode":  "Manual"
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "firewall_profiles",
+                         "status":  "SUCCESS",
+                         "collected_at_utc":  "2026-11-30T11:47:41.3156283Z",
+                         "item_count":  3,
+                         "data":  [
+                                      {
+                                          "Name":  "Domain",
+                                          "Enabled":  1,
+                                          "DefaultInboundAction":  0,
+                                          "DefaultOutboundAction":  0
+                                      },
+                                      {
+                                          "Name":  "Private",
+                                          "Enabled":  1,
+                                          "DefaultInboundAction":  0,
+                                          "DefaultOutboundAction":  0
+                                      },
+                                      {
+                                          "Name":  "Public",
+                                          "Enabled":  1,
+                                          "DefaultInboundAction":  0,
+                                          "DefaultOutboundAction":  0
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "defender_status",
+                         "status":  "SUCCESS",
+                         "collected_at_utc":  "2026-11-30T11:47:43.7541522Z",
+                         "item_count":  1,
+                         "data":  [
+                                      {
+                                          "AMServiceEnabled":  true,
+                                          "AntivirusEnabled":  true,
+                                          "RealTimeProtectionEnabled":  true,
+                                          "AntivirusSignatureLastUpdated":  "\/Date(1796011068000)\/"
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "security_events",
+                         "status":  "SUCCESS",
+                         "collected_at_utc":  "2026-11-30T11:47:44.9434364Z",
+                         "item_count":  50,
+                         "data":  [
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:43:49.5838385Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4628014,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:41:13.1557739Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4627754,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:41:09.4304939Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4627734,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:38:37.9497856Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4627372,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:38:35.5535961Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4627362,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:37:28.2964478Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4627222,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:36:41.3809922Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4627133,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:36:40.0211583Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4627129,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:36:14.7708206Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4627065,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:58.6719309Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4627023,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:47.4006009Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626944,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:34.3298414Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626863,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:15.3782730Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626317,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:15.0658398Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626312,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:14.7279416Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626309,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:14.0730354Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626285,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:13.8675946Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626276,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:13.7083083Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626267,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:13.5549749Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626261,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:13.2097334Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626253,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:13.1654269Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626250,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:13.1654067Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626249,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:32:56.1651883Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4626021,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:31:08.4261069Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625842,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:31:03.1650098Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625828,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:31:02.3179392Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625818,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:31:02.2608548Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625813,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:30:34.0859173Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625766,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:29:21.9126305Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625643,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:29:21.4541062Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625638,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:29:21.1522088Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625632,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:29:19.6771462Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625619,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:28:22.4451321Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625463,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:26:49.9943578Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625199,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:26:49.5087199Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625187,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:26:49.2576012Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625182,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:26:49.1852709Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4625178,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:51:54.1941577Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4624550,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:50:28.9754732Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4624401,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:45:00.6366698Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4623838,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:45:00.2108360Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4623834,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:44:59.2210856Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4623829,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:44:59.1335149Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4623824,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:44:58.4350771Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4623820,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:44:58.3076236Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4623807,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:34:55.5656114Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4622771,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:30:14.8733296Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4622320,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:19:55.4570569Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4621206,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:19:48.2301651Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4621195,
+                                          "LogName":  "Security"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T07:19:09.4604079Z",
+                                          "Id":  4624,
+                                          "ProviderName":  "Microsoft-Windows-Security-Auditing",
+                                          "RecordId":  4621051,
+                                          "LogName":  "Security"
+                                      }
+                                  ],
+                         "error":  null
+                     },
+                     {
+                         "section":  "system_events",
+                         "status":  "SUCCESS",
+                         "collected_at_utc":  "2026-11-30T11:47:45.6285522Z",
+                         "item_count":  30,
+                         "data":  [
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:46:54.5703020Z",
+                                          "Id":  2,
+                                          "ProviderName":  "Microsoft-Windows-IsolatedUserMode",
+                                          "RecordId":  118929,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:46:41.8183826Z",
+                                          "Id":  158,
+                                          "ProviderName":  "Microsoft-Windows-Time-Service",
+                                          "RecordId":  118928,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:44:22.8912454Z",
+                                          "Id":  16,
+                                          "ProviderName":  "Microsoft-Windows-Kernel-General",
+                                          "RecordId":  118927,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:43:49.3874689Z",
+                                          "Id":  16,
+                                          "ProviderName":  "Microsoft-Windows-Kernel-General",
+                                          "RecordId":  118926,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:43:49.3838803Z",
+                                          "Id":  16,
+                                          "ProviderName":  "Microsoft-Windows-Kernel-General",
+                                          "RecordId":  118925,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:43:49.3804407Z",
+                                          "Id":  16,
+                                          "ProviderName":  "Microsoft-Windows-Kernel-General",
+                                          "RecordId":  118924,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:40:48.0728038Z",
+                                          "Id":  7040,
+                                          "ProviderName":  "Service Control Manager",
+                                          "RecordId":  118923,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:38:35.8155990Z",
+                                          "Id":  7040,
+                                          "ProviderName":  "Service Control Manager",
+                                          "RecordId":  118922,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:37:39.9756614Z",
+                                          "Id":  19,
+                                          "ProviderName":  "Microsoft-Windows-WindowsUpdateClient",
+                                          "RecordId":  118921,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:37:29.4031957Z",
+                                          "Id":  43,
+                                          "ProviderName":  "Microsoft-Windows-WindowsUpdateClient",
+                                          "RecordId":  118920,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:37:29.4031925Z",
+                                          "Id":  44,
+                                          "ProviderName":  "Microsoft-Windows-WindowsUpdateClient",
+                                          "RecordId":  118919,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:36:39.2164576Z",
+                                          "Id":  10016,
+                                          "ProviderName":  "Microsoft-Windows-DistributedCOM",
+                                          "RecordId":  118918,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:36:39.2154580Z",
+                                          "Id":  10016,
+                                          "ProviderName":  "Microsoft-Windows-DistributedCOM",
+                                          "RecordId":  118917,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:36:39.2144588Z",
+                                          "Id":  10016,
+                                          "ProviderName":  "Microsoft-Windows-DistributedCOM",
+                                          "RecordId":  118916,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:36:39.2134034Z",
+                                          "Id":  10016,
+                                          "ProviderName":  "Microsoft-Windows-DistributedCOM",
+                                          "RecordId":  118915,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:34.7411805Z",
+                                          "Id":  1,
+                                          "ProviderName":  "Microsoft-Windows-IsolatedUserMode",
+                                          "RecordId":  118914,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:34.7397375Z",
+                                          "Id":  5,
+                                          "ProviderName":  "Microsoft-Windows-IsolatedUserMode",
+                                          "RecordId":  118913,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:22.4385983Z",
+                                          "Id":  16,
+                                          "ProviderName":  "Microsoft-Windows-Kernel-General",
+                                          "RecordId":  118912,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:17.3529880Z",
+                                          "Id":  16,
+                                          "ProviderName":  "Microsoft-Windows-Kernel-General",
+                                          "RecordId":  118911,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:15.9377163Z",
+                                          "Id":  16,
+                                          "ProviderName":  "Microsoft-Windows-Kernel-General",
+                                          "RecordId":  118910,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:35:13.2368260Z",
+                                          "Id":  7001,
+                                          "ProviderName":  "Microsoft-Windows-Winlogon",
+                                          "RecordId":  118909,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:34:29.6795221Z",
+                                          "Id":  2,
+                                          "ProviderName":  "Microsoft-Windows-IsolatedUserMode",
+                                          "RecordId":  118908,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:29:22.1376391Z",
+                                          "Id":  10016,
+                                          "ProviderName":  "Microsoft-Windows-DistributedCOM",
+                                          "RecordId":  118907,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:29:21.7995739Z",
+                                          "Id":  158,
+                                          "ProviderName":  "Microsoft-Windows-Time-Service",
+                                          "RecordId":  118906,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:29:21.3764868Z",
+                                          "Id":  7023,
+                                          "ProviderName":  "Service Control Manager",
+                                          "RecordId":  118905,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:28:49.5849041Z",
+                                          "Id":  1014,
+                                          "ProviderName":  "Microsoft-Windows-DNS-Client",
+                                          "RecordId":  118904,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:27:33.4639654Z",
+                                          "Id":  37,
+                                          "ProviderName":  "Microsoft-Windows-Kernel-Processor-Power",
+                                          "RecordId":  118903,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:27:32.8661123Z",
+                                          "Id":  1025,
+                                          "ProviderName":  "Microsoft-Windows-TPM-WMI",
+                                          "RecordId":  118902,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:27:30.0994193Z",
+                                          "Id":  1282,
+                                          "ProviderName":  "Microsoft-Windows-TPM-WMI",
+                                          "RecordId":  118901,
+                                          "LogName":  "System"
+                                      },
+                                      {
+                                          "TimeCreatedUtc":  "2026-11-30T11:27:29.5634580Z",
+                                          "Id":  17,
+                                          "ProviderName":  "TPM",
+                                          "RecordId":  118900,
+                                          "LogName":  "System"
+                                      }
+                                  ],
+                         "error":  null
+                     }
+                 ]
+}

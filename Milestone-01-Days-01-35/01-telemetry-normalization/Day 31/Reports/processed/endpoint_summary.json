@@ -1,0 +1,61 @@
+{
+  "dataset_type": "synthetic_training_data",
+  "valid_record_count": 6,
+  "invalid_record_count": 0,
+  "event_type_counts": {
+    "process_creation": 3,
+    "network_connection": 1,
+    "file_observation": 1,
+    "sensor_health": 1
+  },
+  "unique_hosts": [
+    "NS-WKS-031"
+  ],
+  "network_observation_count": 1,
+  "process_observation_count": 3,
+  "process_relationships": [
+    {
+      "event_id": "EVT-031-001",
+      "timestamp_utc": "2026-11-30T09:00:00Z",
+      "process_guid": "PROC-001",
+      "process_name": "explorer.exe",
+      "parent_process_guid": null,
+      "parent_process_name": null
+    },
+    {
+      "event_id": "EVT-031-002",
+      "timestamp_utc": "2026-11-30T09:01:00Z",
+      "process_guid": "PROC-002",
+      "process_name": "updater.exe",
+      "parent_process_guid": "PROC-001",
+      "parent_process_name": "explorer.exe"
+    },
+    {
+      "event_id": "EVT-031-003",
+      "timestamp_utc": "2026-11-30T09:01:20Z",
+      "process_guid": "PROC-003",
+      "process_name": "helper.exe",
+      "parent_process_guid": "PROC-002",
+      "parent_process_name": "updater.exe"
+    }
+  ],
+  "network_observations": [
+    {
+      "event_id": "EVT-031-004",
+      "timestamp_utc": "2026-11-30T09:02:00Z",
+      "process_guid": "PROC-003",
+      "process_name": "helper.exe",
+      "user": "analyst01",
+      "destination_ip": "203.0.113.20",
+      "destination_port": 443
+    }
+  ],
+  "analyst_review_required": true,
+  "maliciousness_verdict": "not_determined",
+  "limitations": [
+    "Synthetic training data only",
+    "No real EDR platform was used",
+    "No threat-intelligence verdict was supplied",
+    "The dataset may not represent complete endpoint activity"
+  ]
+}

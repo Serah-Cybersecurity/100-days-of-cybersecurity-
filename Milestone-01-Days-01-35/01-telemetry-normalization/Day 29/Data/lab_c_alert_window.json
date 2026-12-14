@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "fixture_id": "SYN-LABC-WINDOW-001",
+  "synthetic": true,
+  "alert_id": "SYN-LABC-4728-001",
+  "host_dc": "DC01.corp-sim.example",
+  "window_utc": {
+    "start": "2026-11-30T20:00:00Z",
+    "end": "2026-11-30T20:30:00Z"
+  },
+  "events": [
+    {
+      "timestamp_utc": "2026-11-30T20:10:00Z",
+      "event_id": 4720,
+      "summary": "Synthetic user account creation recorded prior to group change",
+      "actor_account": "adm.jdoe",
+      "actor_sid": "S-1-5-21-555001-555002-555003-1105",
+      "target_account": "svc.payroll-sync",
+      "target_sid": "S-1-5-21-555001-555002-555003-2109"
+    },
+    {
+      "timestamp_utc": "2026-11-30T20:15:00Z",
+      "event_id": 4728,
+      "summary": "Member added to security-enabled global group",
+      "actor_account": "adm.jdoe",
+      "actor_sid": "S-1-5-21-555001-555002-555003-1105",
+      "actor_logon_id": "0x4A91B",
+      "member_account": "svc.payroll-sync",
+      "member_sid": "S-1-5-21-555001-555002-555003-2109",
+      "target_group": "Privileged-Ops-Sim",
+      "target_group_sid": "S-1-5-21-555001-555002-555003-5120"
+    },
+    {
+      "timestamp_utc": "2026-11-30T20:18:10Z",
+      "event_id": 4624,
+      "summary": "Synthetic logon event observed after group addition",
+      "account": "svc.payroll-sync",
+      "sid": "S-1-5-21-555001-555002-555003-2109",
+      "logon_type": 3
+    },
+    {
+      "timestamp_utc": "2026-11-30T20:18:12Z",
+      "event_id": 4672,
+      "summary": "Synthetic special privileges assigned to new logon",
+      "account": "svc.payroll-sync",
+      "sid": "S-1-5-21-555001-555002-555003-2109"
+    }
+  ],
+  "coverage_notes": "Synthetic training fixture only. Absence of additional events outside this window or across other DCs does not prove no other activity occurred."
+}

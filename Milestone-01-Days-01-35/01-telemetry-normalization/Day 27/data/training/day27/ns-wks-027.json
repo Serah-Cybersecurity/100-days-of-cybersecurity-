@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "collected_at_utc": "2026-11-29T12:00:00.0000000Z",
+  "asset": {
+    "label": "NS-WKS-027",
+    "synthetic_dataset": true,
+    "operating_system": {
+      "collection_status": "success",
+      "caption": "Microsoft Windows 11 Enterprise",
+      "version": "10.0.EXAMPLE-BUILD",
+      "build_number": "EXAMPLE-BUILD"
+    }
+  },
+  "controls": {
+    "defender": {
+      "collection_status": "success",
+      "antivirus_enabled": true,
+      "real_time_protection_enabled": true,
+      "running_mode": "Normal",
+      "signature_last_updated": null
+    },
+    "firewall_profiles": [
+      {
+        "name": "Domain",
+        "enabled": true,
+        "default_inbound_action": "Block",
+        "default_outbound_action": "Allow"
+      },
+      {
+        "name": "Private",
+        "enabled": true,
+        "default_inbound_action": "Block",
+        "default_outbound_action": "Allow"
+      },
+      {
+        "name": "Public",
+        "enabled": false,
+        "default_inbound_action": "Block",
+        "default_outbound_action": "Allow"
+      }
+    ],
+    "uac": {
+      "collection_status": "success",
+      "enable_lua": 1,
+      "prompt_on_secure_desktop": 0
+    }
+  },
+  "patch_inventory": [
+    {
+      "hotfix_id": "KB-EXAMPLE-001",
+      "installed_on": "2026-11-20"
+    }
+  ],
+  "limitations": [
+    "Synthetic training input for Northstar Services workstation NS-WKS-027; not live endpoint telemetry."
+  ]
+}

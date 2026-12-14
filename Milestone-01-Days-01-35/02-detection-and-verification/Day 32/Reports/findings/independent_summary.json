@@ -1,0 +1,25 @@
+{
+  "dataset_type": "synthetic_lab_b_independent",
+  "valid_record_count": 12,
+  "quarantined_record_count": 2,
+  "sources_present": [
+    "dns_sensor_simulator",
+    "endpoint_simulator",
+    "identity_simulator",
+    "network_sensor_simulator",
+    "sensor_health_simulator"
+  ],
+  "correlation_count": 12,
+  "coverage_gaps": [
+    "Network flow FLOW-204-001 lacks host.asset_id; host attribution relies on IP/timing context",
+    "Network flow FLOW-209-002 lacks host.asset_id; host attribution relies on IP/timing context"
+  ],
+  "entity_index_counts": {
+    "events_by_event_id": 12,
+    "events_by_asset_id": 2,
+    "events_by_process_entity_id": 3,
+    "events_by_user_id": 2,
+    "events_by_sensor_id": 1
+  },
+  "maliciousness_verdict": "NOT_DETERMINED"
+}

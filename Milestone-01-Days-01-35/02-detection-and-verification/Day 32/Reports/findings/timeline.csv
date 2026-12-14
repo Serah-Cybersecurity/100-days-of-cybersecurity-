@@ -1,0 +1,8 @@
+sequence,event_time_utc,event_time_original,ingestion_time_utc,ingestion_time_original,event_id,source,event_type,asset_id,hostname,user_id,process_entity_id,pid,dns_query,destination_ip,destination_port
+1,2026-12-02T09:55:00Z,2026-12-02T09:55:00Z,2026-12-02T09:55:03Z,2026-12-02T09:55:03Z,ID-032-001,identity_simulator,user_logon,ASSET-032,NS-WKS-032,USER-032,,,,,
+2,2026-12-02T10:00:00Z,2026-12-02T10:00:00Z,2026-12-02T10:00:04Z,2026-12-02T10:00:04Z,EDR-032-001,endpoint_simulator,process_start,ASSET-032,NS-WKS-032,USER-032,PROC-032-A,4200,,,
+3,2026-12-02T10:00:02Z,2026-12-02T10:00:02Z,2026-12-02T10:00:05Z,2026-12-02T10:00:05Z,EDR-032-002,endpoint_simulator,process_start,ASSET-032,NS-WKS-032,USER-032,PROC-032-B,4210,,,
+4,2026-12-02T10:00:04Z,2026-12-02T10:00:04Z,2026-12-02T10:00:08Z,2026-12-02T10:00:08Z,DNS-032-001,dns_sensor_simulator,dns_answer,ASSET-032,NS-WKS-032,,,,service.example.test,,
+5,2026-12-02T10:00:06Z,2026-12-02T10:00:06Z,2026-12-02T10:00:09Z,2026-12-02T10:00:09Z,EDR-032-003,endpoint_simulator,endpoint_network_connection,ASSET-032,NS-WKS-032,USER-032,PROC-032-B,4210,,203.0.113.40,443
+6,2026-12-02T10:00:07Z,2026-12-02T10:00:07Z,2026-12-02T10:00:12Z,2026-12-02T10:00:12Z,NET-032-001,network_sensor_simulator,network_flow,,,,,,,203.0.113.40,443
+7,2026-12-02T10:00:10Z,2026-12-02T10:00:10Z,2026-12-02T10:00:11Z,2026-12-02T10:00:11Z,HEALTH-032-001,sensor_health_simulator,sensor_heartbeat,ASSET-032,NS-WKS-032,,,,,,

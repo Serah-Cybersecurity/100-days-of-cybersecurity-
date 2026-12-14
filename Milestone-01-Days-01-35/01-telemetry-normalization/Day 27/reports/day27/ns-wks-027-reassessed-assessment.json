@@ -1,0 +1,89 @@
+﻿{
+  "assessment_schema_version": "1.0",
+  "collected_at_utc": "2026-11-29T15:45:00.0000000Z",
+  "baseline_id": "day27-learning-baseline-v1",
+  "baseline_version": "1.0",
+  "asset": {
+    "label": "NS-WKS-027",
+    "synthetic_dataset": true,
+    "operating_system": {
+      "collection_status": "success",
+      "caption": "Microsoft Windows 11 Enterprise",
+      "version": "10.0.EXAMPLE-BUILD",
+      "build_number": "EXAMPLE-BUILD"
+    }
+  },
+  "summary": {
+    "PASS": 6,
+    "FAIL": 1,
+    "REVIEW": 0,
+    "UNKNOWN": 0
+  },
+  "findings": [
+    {
+      "control": "Microsoft Defender Antivirus Enabled",
+      "status": "PASS",
+      "expected": true,
+      "observed": true,
+      "evidence": "controls.defender.antivirus_enabled",
+      "reason": "Observed boolean matches baseline expectation."
+    },
+    {
+      "control": "Microsoft Defender Real-Time Protection Enabled",
+      "status": "PASS",
+      "expected": true,
+      "observed": true,
+      "evidence": "controls.defender.real_time_protection_enabled",
+      "reason": "Observed boolean matches baseline expectation."
+    },
+    {
+      "control": "Windows Firewall Domain Profile Enabled",
+      "status": "PASS",
+      "expected": true,
+      "observed": true,
+      "evidence": "controls.firewall_profiles.domain.enabled",
+      "reason": "Observed boolean matches baseline expectation."
+    },
+    {
+      "control": "Windows Firewall Private Profile Enabled",
+      "status": "PASS",
+      "expected": true,
+      "observed": true,
+      "evidence": "controls.firewall_profiles.private.enabled",
+      "reason": "Observed boolean matches baseline expectation."
+    },
+    {
+      "control": "Windows Firewall Public Profile Enabled",
+      "status": "PASS",
+      "expected": true,
+      "observed": true,
+      "evidence": "controls.firewall_profiles.public.enabled",
+      "reason": "Observed boolean matches baseline expectation."
+    },
+    {
+      "control": "UAC EnableLUA",
+      "status": "PASS",
+      "expected": 1,
+      "observed": 1,
+      "evidence": "controls.uac.enable_lua",
+      "reason": "Observed setting matches baseline expectation."
+    },
+    {
+      "control": "UAC PromptOnSecureDesktop",
+      "status": "FAIL",
+      "expected": 1,
+      "observed": 0,
+      "evidence": "controls.uac.prompt_on_secure_desktop",
+      "reason": "Observed setting differs from learning baseline expectation."
+    }
+  ],
+  "limitations": [
+    "Synthetic post-change training snapshot for Northstar Services workstation NS-WKS-027; not live telemetry.",
+    "This is an educational baseline, not an official Microsoft or CIS benchmark.",
+    "Defender checks require review when another approved antivirus provider is active.",
+    "Firewall profile state does not prove that all firewall rules are appropriate.",
+    "UAC values must be interpreted in the context of device policy.",
+    "Patch compliance is not assessed by this baseline.",
+    "This assessment engine expects all required baseline keys in the input baseline file."
+  ]
+}

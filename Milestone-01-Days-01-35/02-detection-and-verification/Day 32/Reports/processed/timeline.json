@@ -1,0 +1,212 @@
+[
+  {
+    "sequence": 1,
+    "event_time_utc": "2026-12-02T09:55:00Z",
+    "event_time_original": "2026-12-02T09:55:00Z",
+    "ingestion_time_utc": "2026-12-02T09:55:03Z",
+    "ingestion_time_original": "2026-12-02T09:55:03Z",
+    "event_id": "ID-032-001",
+    "source": "identity_simulator",
+    "event_type": "user_logon",
+    "asset_id": "ASSET-032",
+    "hostname": "NS-WKS-032",
+    "user_id": "USER-032",
+    "process_entity_id": null,
+    "pid": null,
+    "dns_query": null,
+    "destination_ip": null,
+    "destination_port": null,
+    "correlation_ids": [
+      "CORR-032-004",
+      "CORR-032-005",
+      "CORR-032-006"
+    ],
+    "missing_correlations": [],
+    "provenance": {
+      "record_origin": "synthetic",
+      "original_event_id": "ID-032-001",
+      "source_file": "identity_events.jsonl",
+      "line_number": 1
+    }
+  },
+  {
+    "sequence": 2,
+    "event_time_utc": "2026-12-02T10:00:00Z",
+    "event_time_original": "2026-12-02T10:00:00Z",
+    "ingestion_time_utc": "2026-12-02T10:00:04Z",
+    "ingestion_time_original": "2026-12-02T10:00:04Z",
+    "event_id": "EDR-032-001",
+    "source": "endpoint_simulator",
+    "event_type": "process_start",
+    "asset_id": "ASSET-032",
+    "hostname": "NS-WKS-032",
+    "user_id": "USER-032",
+    "process_entity_id": "PROC-032-A",
+    "pid": 4200,
+    "dns_query": null,
+    "destination_ip": null,
+    "destination_port": null,
+    "correlation_ids": [
+      "CORR-032-001",
+      "CORR-032-004"
+    ],
+    "missing_correlations": [],
+    "provenance": {
+      "record_origin": "synthetic",
+      "original_event_id": "EDR-032-001",
+      "source_file": "endpoint_events.jsonl",
+      "line_number": 1
+    }
+  },
+  {
+    "sequence": 3,
+    "event_time_utc": "2026-12-02T10:00:02Z",
+    "event_time_original": "2026-12-02T10:00:02Z",
+    "ingestion_time_utc": "2026-12-02T10:00:05Z",
+    "ingestion_time_original": "2026-12-02T10:00:05Z",
+    "event_id": "EDR-032-002",
+    "source": "endpoint_simulator",
+    "event_type": "process_start",
+    "asset_id": "ASSET-032",
+    "hostname": "NS-WKS-032",
+    "user_id": "USER-032",
+    "process_entity_id": "PROC-032-B",
+    "pid": 4210,
+    "dns_query": null,
+    "destination_ip": null,
+    "destination_port": null,
+    "correlation_ids": [
+      "CORR-032-001",
+      "CORR-032-005"
+    ],
+    "missing_correlations": [],
+    "provenance": {
+      "record_origin": "synthetic",
+      "original_event_id": "EDR-032-002",
+      "source_file": "endpoint_events.jsonl",
+      "line_number": 2
+    }
+  },
+  {
+    "sequence": 4,
+    "event_time_utc": "2026-12-02T10:00:04Z",
+    "event_time_original": "2026-12-02T10:00:04Z",
+    "ingestion_time_utc": "2026-12-02T10:00:08Z",
+    "ingestion_time_original": "2026-12-02T10:00:08Z",
+    "event_id": "DNS-032-001",
+    "source": "dns_sensor_simulator",
+    "event_type": "dns_answer",
+    "asset_id": "ASSET-032",
+    "hostname": "NS-WKS-032",
+    "user_id": null,
+    "process_entity_id": null,
+    "pid": null,
+    "dns_query": "service.example.test",
+    "destination_ip": null,
+    "destination_port": null,
+    "correlation_ids": [
+      "CORR-032-003"
+    ],
+    "missing_correlations": [
+      "user.id"
+    ],
+    "provenance": {
+      "record_origin": "synthetic",
+      "original_event_id": "DNS-032-001",
+      "source_file": "dns_events.jsonl",
+      "line_number": 1
+    }
+  },
+  {
+    "sequence": 5,
+    "event_time_utc": "2026-12-02T10:00:06Z",
+    "event_time_original": "2026-12-02T10:00:06Z",
+    "ingestion_time_utc": "2026-12-02T10:00:09Z",
+    "ingestion_time_original": "2026-12-02T10:00:09Z",
+    "event_id": "EDR-032-003",
+    "source": "endpoint_simulator",
+    "event_type": "endpoint_network_connection",
+    "asset_id": "ASSET-032",
+    "hostname": "NS-WKS-032",
+    "user_id": "USER-032",
+    "process_entity_id": "PROC-032-B",
+    "pid": 4210,
+    "dns_query": null,
+    "destination_ip": "203.0.113.40",
+    "destination_port": 443,
+    "correlation_ids": [
+      "CORR-032-002",
+      "CORR-032-006"
+    ],
+    "missing_correlations": [],
+    "provenance": {
+      "record_origin": "synthetic",
+      "original_event_id": "EDR-032-003",
+      "source_file": "endpoint_events.jsonl",
+      "line_number": 3
+    }
+  },
+  {
+    "sequence": 6,
+    "event_time_utc": "2026-12-02T10:00:07Z",
+    "event_time_original": "2026-12-02T10:00:07Z",
+    "ingestion_time_utc": "2026-12-02T10:00:12Z",
+    "ingestion_time_original": "2026-12-02T10:00:12Z",
+    "event_id": "NET-032-001",
+    "source": "network_sensor_simulator",
+    "event_type": "network_flow",
+    "asset_id": null,
+    "hostname": null,
+    "user_id": null,
+    "process_entity_id": null,
+    "pid": null,
+    "dns_query": null,
+    "destination_ip": "203.0.113.40",
+    "destination_port": 443,
+    "correlation_ids": [
+      "CORR-032-002",
+      "CORR-032-003",
+      "CORR-032-007"
+    ],
+    "missing_correlations": [
+      "host.asset_id",
+      "user.id"
+    ],
+    "provenance": {
+      "record_origin": "synthetic",
+      "original_event_id": "NET-032-001",
+      "source_file": "network_events.jsonl",
+      "line_number": 1
+    }
+  },
+  {
+    "sequence": 7,
+    "event_time_utc": "2026-12-02T10:00:10Z",
+    "event_time_original": "2026-12-02T10:00:10Z",
+    "ingestion_time_utc": "2026-12-02T10:00:11Z",
+    "ingestion_time_original": "2026-12-02T10:00:11Z",
+    "event_id": "HEALTH-032-001",
+    "source": "sensor_health_simulator",
+    "event_type": "sensor_heartbeat",
+    "asset_id": "ASSET-032",
+    "hostname": "NS-WKS-032",
+    "user_id": null,
+    "process_entity_id": null,
+    "pid": null,
+    "dns_query": null,
+    "destination_ip": null,
+    "destination_port": null,
+    "correlation_ids": [
+      "CORR-032-007"
+    ],
+    "missing_correlations": [
+      "user.id"
+    ],
+    "provenance": {
+      "record_origin": "synthetic",
+      "original_event_id": "HEALTH-032-001",
+      "source_file": "sensor_health.jsonl",
+      "line_number": 1
+    }
+  }
+]
