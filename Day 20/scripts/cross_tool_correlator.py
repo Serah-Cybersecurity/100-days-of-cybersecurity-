@@ -1,6 +1,6 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """
-Day 20 — Integrated Network Threat Hunting & Detection Engineering
+Day 20 â€” Integrated Network Threat Hunting & Detection Engineering
 Cross-Tool Correlation Engine (Suricata EVE JSON + Zeek Logs)
 
 Correlates Suricata EVE JSON alerts with Zeek network logs using:
@@ -208,10 +208,10 @@ def correlate_logs(suricata_dir, zeek_dir, window_seconds):
         print(f"  Zeek Session UID: {res['zeek_uid']}")
         if res['dns_records']:
             for dns in res['dns_records']:
-                print(f"  └─ Associated DNS Query : {dns.get('query')} (Type: {dns.get('qtype_name')}) -> Answers: {dns.get('answers')}")
+                print(f"  â””â”€ Associated DNS Query : {dns.get('query')} (Type: {dns.get('qtype_name')}) -> Answers: {dns.get('answers')}")
         if res['ssl_records']:
             for ssl in res['ssl_records']:
-                print(f"  └─ Associated TLS Server: {ssl.get('server_name')}")
+                print(f"  â””â”€ Associated TLS Server: {ssl.get('server_name')}")
         print()
 
 
@@ -222,10 +222,11 @@ def main():
     parser.add_argument("--window-seconds", type=float, default=30.0, help="Max allowed timestamp delta (seconds)")
 
     args = parser.parse_args()
-    correlate_logs(args.suricata-dir if hasattr(args, 'suricata-dir') else args.suricata_dir,
-                   args.zeek-dir if hasattr(args, 'zeek-dir') else args.zeek_dir,
+    correlate_logs(args.suricata_dir if hasattr(args, 'suricata-dir') else args.suricata_dir,
+                   args.zeek_dir if hasattr(args, 'zeek-dir') else args.zeek_dir,
                    args.window_seconds)
 
 
 if __name__ == "__main__":
     main()
+

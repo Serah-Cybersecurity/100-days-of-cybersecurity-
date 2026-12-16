@@ -1,4 +1,4 @@
-# Technical Note: Cross-Tool Correlation Using Community ID
+﻿# Technical Note: Cross-Tool Correlation Using Community ID
 
 **Author:** Serah Mulwa
 
@@ -8,7 +8,7 @@
 
 In a multi-tool security monitoring architecture, correlating alerts from an Intrusion Detection System (Suricata) with connection logs from a Network Security Monitor (Zeek) has historically been challenging. Each tool generates its own internal session trackers (`flow_id` in Suricata versus `uid` in Zeek), preventing direct comparison.
 
-This technical note documents **Community ID**—an open standard flow-hashing specification that solves this correlation problem. By generating a standardized, hash-based identifier from network 5-tuples and a shared seed, Community ID allows analysts to seamlessly pivot between Suricata security alerts and Zeek connection records.
+This technical note documents **Community ID**â€”an open standard flow-hashing specification that solves this correlation problem. By generating a standardized, hash-based identifier from network 5-tuples and a shared seed, Community ID allows analysts to seamlessly pivot between Suricata security alerts and Zeek connection records.
 
 ## 2. The Multi-Tool Correlation Challenge
 
@@ -48,22 +48,22 @@ Developed as an open standard by Corelight, **Community ID** is a canonical hash
 
 ```
                   SAME NETWORK FLOW
-                          │
-        ┌─────────────────┴─────────────────┐
-        ▼                                   ▼
+                          â”‚
+        â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+        â–¼                                   â–¼
     SURICATA                              ZEEK
-        │                                   │
-        ▼                                   ▼
+        â”‚                                   â”‚
+        â–¼                                   â–¼
     EVE RECORD                         CONN RECORD
-        │                                   │
-        └─────────────────┬─────────────────┘
-                          ▼
+        â”‚                                   â”‚
+        â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+                          â–¼
                      COMMUNITY ID
-                          │
-                          ▼
+                          â”‚
+                          â–¼
                      SHARED VALUE
-                          │
-                          ▼
+                          â”‚
+                          â–¼
                    CROSS-TOOL PIVOT
 ```
 

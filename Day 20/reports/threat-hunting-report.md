@@ -1,4 +1,4 @@
-# Day 20 Incident Investigation & Correlation Report: Multi-Tool Telemetry Pivoting
+﻿# Day 20 Incident Investigation & Correlation Report: Multi-Tool Telemetry Pivoting
 
 **Analyst:** Serah Mulwa  
 **Lab Context:** Day 20 - Integrated Network Threat Hunting & Detection Engineering  
@@ -23,13 +23,13 @@ The Suricata EVE JSON output was queried using `jq` to extract alerts and their 
 jq -r 'select(.event_type == "alert") | .community_id // empty' output/suricata/eve.json
 ```
 
-* **Extracted Hash Sample:** `1:qQZURsTvB7+LXx5x83z0/KkPQA=`
+* **Extracted Hash Sample:** `1:qQZURsTvBl7\+lXx5x83z0/kKpQA=`
 
 ### Step 2: Cross-Tool Lookup in Zeek (`conn.log`)
 The extracted hash string was searched across Zeek connection logs using `grep` to verify matching 5-tuples:
 
 ```bash
-grep -F '1:qQZURsTvB7+LXx5x83z0/KkPQA=' output/zeek/conn.log
+grep -F '1:qQZURsTvBl7\+lXx5x83z0/kKpQA=' output/zeek/conn.log
 ```
 
 * **Correlation Result:** Match confirmed. Both tools independently generated identical flow hashes for the same underlying network stream.
@@ -63,10 +63,10 @@ grep -F 'CUpfru4e9q1UHG9Axi' output/zeek/dns.log
 **Yes.** Explicitly enabling `community-id: true` and setting `community-id-seed: 0` under the `eve-log` block in `config/suricata-day20.yaml` ensured every alert record was populated with a `community_id` field.
 
 ### 3. Did Zeek record the corresponding connection?
-**Yes.** Zeek’s `conn.log` captured the identical UDP connection tuple (`10.0.2.15:48359` $\to$ `192.168.100.1:53`).
+**Yes.** Zeekâ€™s `conn.log` captured the identical UDP connection tuple (`10.0.2.15:48359` $\to$ `192.168.100.1:53`).
 
 ### 4. Did both tools generate the same Community ID?
-**Yes.** Both Suricata and Zeek were executed against the exact same trace file (`day20.pcap`) with identical seed parameters (`seed: 0`), resulting in the identical hash string (`1:qQZURsTvB7+LXx5x83z0/KkPQA=`).
+**Yes.** Both Suricata and Zeek were executed against the exact same trace file (`day20.pcap`) with identical seed parameters (`seed: 0`), resulting in the identical hash string (`1:qQZURsTvBl7\+lXx5x83z0/kKpQA=`).
 
 ### 5. What Zeek UID was associated with the connection?
 **`CUpfru4e9q1UHG9Axi`**
