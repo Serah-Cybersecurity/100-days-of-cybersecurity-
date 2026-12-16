@@ -1,4 +1,4 @@
-# Day 20 Threat-Hunting Worksheet
+﻿# Day 20 Threat-Hunting Worksheet
 
 ---
 
@@ -10,11 +10,11 @@
 ### Suricata Evidence:
 * **Alert Signature:** `[1000001] LOCAL LAB DNS query for example.com`
 * **Flow Tuple:** `10.0.2.15:42294 -> 192.168.100.1:53 (UDP)`
-* **Extracted Community ID:** `1:qQZURsTvB7+LXx5x83z0/KkPQA=`
+* **Extracted Community ID:** `1:qQZURsTvBl7+lXx5x83z0/kKpQA=`
 
 ### Zeek Evidence:
 * **Connection UID:** `CMNhdPSs13bACnDRh`
-* **Community ID Hash:** `1:qQZURsTvB7+LXx5x83z0/KkPQA=`
+* **Community ID Hash:** `1:qQZURsTvBl7+lXx5x83z0/kKpQA=`
 * **DNS Log Query:** `example.com` (Type AAAA)
 
 ### Correlation Result:

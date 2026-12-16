@@ -1,4 +1,4 @@
-# Technical Note: Cross-Tool Correlation & Offline PCAP Analysis
+﻿# Technical Note: Cross-Tool Correlation & Offline PCAP Analysis
 
 **Author:** Serah Mulwa
 
@@ -8,7 +8,7 @@
 
 In a multi-tool security monitoring architecture, correlating alerts from an Intrusion Detection System (Suricata) with connection logs from a Network Security Monitor (Zeek) has historically been challenging. Each tool generates its own internal session trackers (`flow_id` in Suricata versus `uid` in Zeek), preventing direct comparison.
 
-This technical note documents **Community ID**—an open standard flow-hashing specification—and details the offline execution of both engines against a single packet capture file (`pcap/day20.pcap`) to achieve 100% hash correlation parity.
+This technical note documents **Community ID**â€”an open standard flow-hashing specificationâ€”and details the offline execution of both engines against a single packet capture file (`pcap/day20.pcap`) to achieve 100% hash correlation parity.
 
 ## 2. Multi-Tool Offline PCAP Execution Syntax
 
@@ -67,9 +67,9 @@ jq -r 'select(.event_type == "alert") | .community_id // "NO COMMUNITY ID"' outp
 ```
 
 **Verified Suricata Output Hashes:**
-* `1:qQZURsTvB7+LXx5x83z0/KkPQA=`
-* `1:P2oNim+dAcDZgQht0+q2HlbuHXU=`
-* `1:I6puVD0/FGCszdfYg++4Rm1dA84=`
+* `1:qQZURsTvBl7+lXx5x83z0/kKpQA=`
+* `1:P2oNim+dAcDZgQhtO+q2HlbuHXU=`
+* `1:I6puVD0/FGcSzdfYg++4Rm1dA84=`
 
 ### 3.2 Extracting Zeek Connection Log Community IDs
 
@@ -81,7 +81,7 @@ jq -c '{uid, community_id, source: ."id.orig_h", destination: ."id.resp_h", prot
 
 **Verified Zeek Output Record:**
 ```json
-{"uid":"CMNhdPSs13bACnDRh","community_id":"1:qQZURsTvB7+LXx5x83z0/KkPQA=","source":"10.0.2.15","destination":"192.168.100.1","protocol":"udp"}
+{"uid":"CMNhdPSs13bACnDRh","community_id":"1:qQZURsTvBl7+lXx5x83z0/kKpQA=","source":"10.0.2.15","destination":"192.168.100.1","protocol":"udp"}
 ```
 
 ---
@@ -95,7 +95,7 @@ By comparing the outputs of Suricata's `eve.json` and Zeek's `conn.log`, exact h
 | **Source Endpoint** | `10.0.2.15` | `10.0.2.15` | **MATCH** |
 | **Destination Endpoint** | `192.168.100.1:53` | `192.168.100.1:53` | **MATCH** |
 | **Transport Protocol** | `UDP` | `udp` | **MATCH** |
-| **Community ID Hash** | `1:qQZURsTvB7+LXx5x83z0/KkPQA=` | `1:qQZURsTvB7+LXx5x83z0/KkPQA=` | **PERFECT MATCH** |
+| **Community ID Hash** | `1:qQZURsTvBl7+lXx5x83z0/kKpQA=` | `1:qQZURsTvBl7+lXx5x83z0/kKpQA=` | **PERFECT MATCH** |
 
 ---
 

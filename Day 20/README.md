@@ -1,4 +1,4 @@
-# Day 20: Integrated Network Threat Hunting & Detection Engineering
+﻿# Day 20: Integrated Network Threat Hunting & Detection Engineering
 
 **Author:** Serah Mulwa  
 **Module:** Day 20 - Integrated Network Threat Hunting & Detection Engineering  
@@ -84,8 +84,8 @@ $$\text{Telemetry Input} \longrightarrow \text{Hash Match} \longrightarrow \text
 
 ### Key Correlator Matches
 
-* **Match #1:** Suricata alert `[1000001] LOCAL LAB DNS query for example.com` matched Zeek session `CMNhdPSs13bACnDRh` via Community ID `1:qQZURsTvB7+LXx5x83z0/KkPQA=`. Pivoting into `dns.log` revealed `AAAA` query for `example.com` returning IPv6 addresses (`2606:4700:10::ac42:93f3`, `2606:4700:10::6814:179a`).
-* **Match #2:** Suricata alert matched Zeek session `Cwm0RP3YRwEK1TkZrd` via Community ID `1:P2oNim+dAcDZgQht0+q2HlbuHXU=`. Pivoting into `dns.log` revealed `A` query for `example.com` returning IPv4 answers (`172.66.147.243`, `104.20.23.154`).
+* **Match #1:** Suricata alert `[1000001] LOCAL LAB DNS query for example.com` matched Zeek session `CMNhdPSs13bACnDRh` via Community ID `1:qQZURsTvBl7+lXx5x83z0/kKpQA=`. Pivoting into `dns.log` revealed `AAAA` query for `example.com` returning IPv6 addresses (`2606:4700:10::ac42:93f3`, `2606:4700:10::6814:179a`).
+* **Match #2:** Suricata alert matched Zeek session `Cwm0RP3YRwEK1TkZrd` via Community ID `1:P2oNim+dAcDZgQhtO+q2HlbuHXU=`. Pivoting into `dns.log` revealed `A` query for `example.com` returning IPv4 answers (`172.66.147.243`, `104.20.23.154`).
 * **Microsecond Timestamp Parity:** Alerts and connection start times aligned precisely within sub-second thresholds across testing windows (`0.1s`, `30s`, `300s`).
 
 ---

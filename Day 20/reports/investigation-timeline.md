@@ -1,9 +1,9 @@
-# Network Investigation Timeline
+﻿# Network Investigation Timeline
 
 | Timestamp | Tool | Event | Source | Destination | Evidence |
 |---|---|---|---|---|---|
 | 2026-11-06T10:43:04.222546Z | Zeek | DNS Query (A Record Lookup) | 10.0.2.15 | 192.168.100.1 | `dns.log` (uid: Cwm0RP3YRwEK1TkZrd, query: example.com) |
-| 2026-11-06T10:43:04.222546Z | Suricata | Local Lab DNS Alert (`sid:1000001`) | 10.0.2.15 | 192.168.100.1 | `eve.json` (Community ID: `1:P2oNim+dAcDZgQht0+q2HlbuHXU=`) |
+| 2026-11-06T10:43:04.222546Z | Suricata | Local Lab DNS Alert (`sid:1000001`) | 10.0.2.15 | 192.168.100.1 | `eve.json` (Community ID: `1:P2oNim+dAcDZgQhtO+q2HlbuHXU=`) |
 | 2026-11-06T10:43:20.653025Z | Zeek | DNS Query & Response | 10.0.2.15 | 192.168.100.1 | `dns.log` (uid: C6kga32wpCLFCqXqk, query: example.com) |
 | 2026-11-06T10:43:20.653025Z | Suricata | Local Lab DNS Alert (`sid:1000001`) | 10.0.2.15 | 192.168.100.1 | `eve.json` (Community ID: `1:I6puVD0/FGcSzdfYg+4Rm1dA84=`) |
 
