@@ -41,16 +41,16 @@ From the matching connection record, the Zeek-specific transaction ID was isolat
 jq -r 'select(.community_id != null) | .uid' output/zeek/conn.log | head -n 1
 ```
 
-* **Extracted Zeek UID:** `CUpfru4e9q1UHG9Axi`
+* **Extracted Zeek UID:** `CMNhdPSs13bACnDRh`
 
 ### Step 4: Protocol Pivoting into `dns.log`
 Using the extracted Zeek UID, protocol-specific telemetry was retrieved to inspect application layer payload details:
 
 ```bash
-grep -F 'CUpfru4e9q1UHG9Axi' output/zeek/dns.log
+grep -F 'CMNhdPSs13bACnDRh' output/zeek/dns.log
 ```
 
-* **Extracted Details:** Confirmed DNS query and response transactions for target host lookup (`2.debian.pool.ntp.org`).
+* **Extracted Details:** Confirmed DNS query and response transactions for target host lookup (`example.com`).
 
 ---
 
@@ -69,10 +69,10 @@ grep -F 'CUpfru4e9q1UHG9Axi' output/zeek/dns.log
 **Yes.** Both Suricata and Zeek were executed against the exact same trace file (`day20.pcap`) with identical seed parameters (`seed: 0`), resulting in the identical hash string (`1:qQZURsTvBl7\+lXx5x83z0/kKpQA=`).
 
 ### 5. What Zeek UID was associated with the connection?
-**`CUpfru4e9q1UHG9Axi`**
+**`CMNhdPSs13bACnDRh`**
 
 ### 6. Was there a related DNS record?
-**Yes.** Pivoting via UID `CUpfru4e9q1UHG9Axi` into `dns.log` revealed the complete query/response transaction including transaction ID, query domain (`2.debian.pool.ntp.org`), record types (`A` / `AAAA`), and returned IP answers.
+**Yes.** Pivoting via UID `CMNhdPSs13bACnDRh` into `dns.log` revealed the complete query/response transaction including transaction ID, query domain (`example.com`), record types (`A` / `AAAA`), and returned IP answers.
 
 ### 7. Were the timestamps consistent?
 **Yes.** Timestamps recorded across Suricata `eve.json` and Zeek `conn.log`/`dns.log` aligned perfectly within the packet capture window.
