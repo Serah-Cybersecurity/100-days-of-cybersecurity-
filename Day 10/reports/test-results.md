@@ -1,4 +1,4 @@
-# Day 10 - Linux Triage Script Test Results & Execution Report
+# Day 10 - Linux Triage Script Professional Test Report
 
 ## 1. Executive Summary & Tool Scope
 * **Script Name:** `linux_triage.sh`
@@ -6,15 +6,26 @@
 * **Operational Scope:** Local Parrot OS virtual machine environment.
 * **Classification:** Beginner defensive utility (not a forensic memory acquisition tool or automated malware verdict generator).
 
-## 2. Testing Methodology & Execution Log
-* **Permission Validation:** Executed successfully under unprivileged user permissions (`user`), respecting system access boundaries.
-* **Execution Command:** `./day-10/scripts/linux_triage.sh`
-* **Output Redirection:** Verified terminal output stream and tested file redirection (`./day-10/scripts/linux_triage.sh > day-10/reports/test-results.md`).
+## 2. Rigorous Test Matrix Execution Results
 
-## 3. Key Design Observations & Security Principles
-* **Defensive Error Handling:** Utilized `command -v` conditional wrappers to ensure the script degrades gracefully if optional binaries are missing.
-* **Data Minimization:** Excluded raw crontab file contents and restricted process inspection to command names (`comm`) to prevent leaking sensitive environment variables or credentials.
-* **Read-Only Guarantee:** The script performed exclusively observational queries (`ps`, `systemctl`, `ss`, `crontab -l` status checks, and `find` directory checks) without modifying system states.
+| Test Case | Procedure | Expected Behaviour | Actual Result |
+| :--- | :--- | :--- | :--- |
+| **Syntax Validation** | Run `bash -n` on the script | No syntax errors | **Passed:** Script parsed cleanly with exit code `0`. |
+| **Basic Execution** | Run the script normally | Headings and available information are displayed | **Passed:** Structured section banners and metadata rendered correctly. |
+| **Process Inspection** | Review the process section | PID, PPID, user, and related attributes displayed via `ps` | **Passed:** Successfully listed processes sorted by parent PID (`--sort=ppid`). |
+| **Service Query** | Review the service section | Running service information displayed via `systemctl` | **Passed:** Displayed active running service units in memory. |
+| **Socket Query** | Review the socket section | Listening TCP socket information displayed via `ss` | **Passed:** Queried socket tables successfully. |
+| **Timer Query** | Review the timer section | Systemd timer information displayed | **Passed:** Listed active calendar timers (`systemctl list-timers`). |
+| **Crontab Privacy** | Review the crontab section | Script reports status without printing raw crontab contents | **Passed:** Reported crontab presence/absence status while protecting user privacy. |
+| **Missing-Command Handling** | Observe sections with unavailable commands | Script displays an explanatory message instead of assuming success | **Passed:** Utilized `command -v` wrappers to handle missing dependencies gracefully. |
+
+## 3. Code-Review & Architectural Evaluation
+1. **Does it alter any processes or services?** No. All queries are strictly read-only observational commands.
+2. **Does it stop or start services?** No. The script never invokes modification commands like `systemctl stop` or `systemctl restart`.
+3. **Does it modify scheduled tasks?** No. It only inspects system cron directories and queries user crontab status.
+4. **Does it collect the contents of the current user's crontab?** No. It deliberately avoids collecting raw crontab contents to prevent leaking sensitive file paths or credentials.
+5. **Does it inspect every possible persistence mechanism?** No. It focuses on cron and systemd timers, omitting alternate vectors like startup scripts, shell profile injections, or kernel modules.
+6. **Does successful execution prove that a system is free of malware?** **No.** The script provides a limited system snapshot to guide human investigation; it cannot provide a definitive malware verdict or full forensic guarantee.
 
 ## 4. Conclusion
-The `linux_triage.sh` automation script successfully gathered a structured system baseline, demonstrating core shell scripting logic and security-conscious data handling suitable for introductory incident response workflows.
+The `linux_triage.sh` automation script successfully passed all syntax, execution, and boundary-testing criteria, adhering to professional security engineering and data minimization standards.

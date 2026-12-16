@@ -19,29 +19,40 @@ This project documents a beginner defensive-security exercise focused on inspect
 * **Core Tools:** Bash, `ps`, `systemctl`, `ss`, `journalctl`, `crontab`, `find`
 
 ## Project Structure
-```text
-day-10/
-├── README.md
-├── notes/
-│   ├── processes.md
-│   ├── services.md
-│   ├── scheduled-tasks.md
-│   └── triage-method.md
-├── lab/
-│   └── samples/
-├── scripts/
-│   └── linux_triage.sh
-├── reports/
-│   └── test-results.md
-└── screenshots/
-    ├── 01-triage-methodology-notes.png
-    ├── 02-top-process-monitoring.png
-    ├── ...
-    └── 15-triage-script-testing-and-chmod.png
-```
 
-   ## What I Built
-The linux_triage.sh script collects a limited, point-in-time system health snapshot to guide human investigation.
+Day 10/
++-- README.md
++-- notes/
+�   +-- network-listeners.md
+�   +-- reflection.md
+�   +-- scheduled-tasks.md
+�   +-- services.md
+�   +-- system-logs.md
+�   +-- triage-investigation-worksheet.md
+�   +-- triage-method.md
+�   +-- vocabulary.md
++-- reports/
+�   +-- test-results.md
++-- screenshots/
+�   +-- cron-and-system-cron-audit.png
+�   +-- environment-baseline.png
+�   +-- htop-process-view.png
+�   +-- listening-tcp-sockets.png
+�   +-- process-snapshot.png
+�   +-- shell-and-proc-inspection.png
+�   +-- shell-and-proc-inspection-2.png
+�   +-- system-logs-journalctl.png
+�   +-- systemctl-enabled-services.png
+�   +-- systemctl-running-services.png
+�   +-- systemd-timers-audit.png
+�   +-- top-process-monitoring.png
+�   +-- triage-script-execution.png
+�   +-- triage-script-execution-2.png
+�   +-- triage-script-execution-3.png
+�   +-- triage-script-process-snapshot.png
+�   +-- triage-script-testing-and-chmod.png
++-- scripts/
++-- linux_triage.sh
 
 ## Core Design Principles:
 -Strictly Read-Only: Never modifies services, stops processes, changes permissions, or deletes files.
