@@ -34,7 +34,7 @@ Three synthetic security alerts were investigated:
 
 ## Technical tool
 
-The Python utility (`day-14/scripts/triage_queue.py`) validates and organises the supplied alert queue (`alert-queue.jsonl`). It enforces schema integrity, validates severity levels, logs malformed JSON records defensively to `sys.stderr`, and outputs alerts sorted by priority (Severity weight $\rightarrow$ Timestamp $\rightarrow$ Alert ID).
+The Python utility (`scripts/triage_queue.py`) validates and organises the supplied alert queue (`alert-queue.jsonl`). It enforces schema integrity, validates severity levels, logs malformed JSON records defensively to `sys.stderr`, and outputs alerts sorted by priority (Severity weight $\rightarrow$ Timestamp $\rightarrow$ Alert ID).
 
 ## Investigations
 
@@ -44,7 +44,7 @@ The Python utility (`day-14/scripts/triage_queue.py`) validates and organises th
 
 ## Testing
 
-A 6-step QA testing suite was conducted and recorded in `day-14/reports/test-results.md`:
+A 6-step QA testing suite was conducted and recorded in `reports/test-results.md`:
 - **TC-001 (Syntax):** Compiled cleanly via `python3 -m py_compile triage_queue.py`.
 - **TC-002 (Happy Path):** Successfully processed `alert-queue.jsonl` (3 valid records, 0 invalid records).
 - **TC-003 (Sorting):** Verified high-severity alert (`SOC-2026-001`) sorted to top of queue.

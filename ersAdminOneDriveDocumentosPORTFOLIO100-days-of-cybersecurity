@@ -1,0 +1,97 @@
+[1mdiff --git a/Day 20/notes/hunting-worksheet.md b/Day 20/notes/hunting-worksheet.md[m
+[1mindex fa0d55b..62a5f2e 100644[m
+[1m--- a/Day 20/notes/hunting-worksheet.md[m	
+[1m+++ b/Day 20/notes/hunting-worksheet.md[m	
+[36m@@ -49,4 +49,4 @@[m [mNo suspicious high-frequency DNS failure spikes or DGA-like random domain failur[m
+ * **Cipher Suite:** `TLS_AES_256_GCM_SHA384`[m
+ [m
+ ### Visibility Limitations & Conclusion:[m
+[31m-While Zeek `ssl.log` confirms the target server domain/IP and validates that strong modern encryption (TLS 1.3 with AES-256-GCM) was negotiated, **packet content payloads and HTTP GET/POST parameters remain fully encrypted**. To inspect payload contents, organizations must deploy endpoint detection and response (EDR) agents or inline SSL/TLS decryption proxies.y[m
+[32m+[m[32mWhile Zeek `ssl.log` confirms the target server domain/IP and validates that strong modern encryption (TLS 1.3 with AES-256-GCM) was negotiated, **packet content payloads and HTTP GET/POST parameters remain fully encrypted**. To inspect payload contents, organizations must deploy endpoint detection and response (EDR) agents or inline SSL/TLS decryption proxies[m
+[1mdiff --git a/Day 20/notes/suricata-community-id-config.md b/Day 20/notes/suricata-community-id-config.md[m
+[1mindex c9634d3..ac41722 100644[m
+[1m--- a/Day 20/notes/suricata-community-id-config.md[m	
+[1m+++ b/Day 20/notes/suricata-community-id-config.md[m	
+[36m@@ -1,4 +1,4 @@[m
+[31m-# Technical Note: Cross-Tool Correlation Using Community ID & Suricata Configuration[m
+[32m+[m[32m﻿# Technical Note: Cross-Tool Correlation Using Community ID & Suricata Configuration[m
+ [m
+ **Author:** Serah Mulwa[m
+ [m
+[36m@@ -8,7 +8,7 @@[m
+ [m
+ In a multi-tool security monitoring architecture, correlating alerts from an Intrusion Detection System (Suricata) with connection logs from a Network Security Monitor (Zeek) has historically been challenging. Each tool generates its own internal session trackers (`flow_id` in Suricata versus `uid` in Zeek), preventing direct comparison.[m
+ [m
+[31m-This technical note documents **Community ID**—an open standard flow-hashing specification that solves this correlation problem—along with the hands-on configuration steps required to enable Community ID hashing within Suricata and validate signature loading using custom rules.[m
+[32m+[m[32mThis technical note documents **Community ID**â€”an open standard flow-hashing specification that solves this correlation problemâ€”along with the hands-on configuration steps required to enable Community ID hashing within Suricata and validate signature loading using custom rules.[m
+ [m
+ ## 2. The Multi-Tool Correlation Challenge[m
+ [m
+[36m@@ -46,26 +46,26 @@[m [mBecause Suricata's `flow_id` and Zeek's `uid` are generated independently, direc[m
+ [m
+ ## 3. What is Community ID?[m
+ [m
+[31m-Developed as an open standard by Corelight, **Community ID** is a canonical hashing algorithm that normalizes network flow metadata into a uniform string representation (e.g., `1:HxMkRMSXRcDEXn0KQrmp0iwucCw=`).[m
+[32m+[m[32mDeveloped as an open standard by Corelight, **Community ID** is a canonical hashing algorithm that normalizes network flow metadata into a uniform string representation (e.g., `1:qQZURsTvBl7+lXx5x83z0/kKpQA=`).[m
+ [m
+ ```[m
+                   SAME NETWORK FLOW[m
+[31m-                          │[m
+[31m-        ┌─────────────────┴─────────────────┐[m
+[31m-        ▼                                   ▼[m
+[32m+[m[32m                          â”‚[m
+[32m+[m[32m        â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”[m
+[32m+[m[32m        â–¼                                   â–¼[m
+     SURICATA                              ZEEK[m
+[31m-        │                                   │[m
+[31m-        ▼                                   ▼[m
+[32m+[m[32m        â”‚                                   â”‚[m
+[32m+[m[32m        â–¼                                   â–¼[m
+     EVE RECORD                         CONN RECORD[m
+[31m-        │                                   │[m
+[31m-        └─────────────────┬─────────────────┘[m
+[31m-                          ▼[m
+[32m+[m[32m        â”‚                                   â”‚[m
+[32m+[m[32m        â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜[m
+[32m+[m[32m                          â–¼[m
+                      COMMUNITY ID[m
+[31m-                          │[m
+[31m-                          ▼[m
+[31m-             1:HxMkRMSXRcDEXn0KQrmp0iwucCw=[m
+[31m-                          │[m
+[31m-                          ▼[m
+[32m+[m[32m                          â”‚[m
+[32m+[m[32m                          â–¼[m
+[32m+[m[32m             1:qQZURsTvBl7+lXx5x83z0/kKpQA=[m
+[32m+[m[32m                          â”‚[m
+[32m+[m[32m                          â–¼[m
+                    CROSS-TOOL PIVOT[m
+ ```[m
+ [m
+[36m@@ -135,7 +135,7 @@[m [mi: suricata: Configuration provided was successfully loaded. Exiting.[m
+ [m
+ ## 7. Operational Value in the SOC[m
+ [m
+[31m-* **Rapid Pivoting:** Analysts can execute a single query (`community_id == "1:HxMkRMSXRcDEXn0KQrmp0iwucCw="`) to pull both the intrusion detection alert and the complete session metadata.[m
+[32m+[m[32m* **Rapid Pivoting:** Analysts can execute a single query (`community_id == "1:qQZURsTvBl7+lXx5x83z0/kKpQA="`) to pull both the intrusion detection alert and the complete session metadata.[m
+ * **Reduced Complexity:** Eliminates the need for cumbersome multi-field matching logic across separate log files.[m
+ * **Automated Normalization:** Enables Python scripts and SIEM engines to stitch multi-vendor logs into a unified timeline effortlessly.[m
+ [m
+[1mdiff --git a/Day 20/reports/day20-threat-hunting-report.md b/Day 20/reports/day20-threat-hunting-report.md[m
+[1mindex a19495c..a75b157 100644[m
+[1m--- a/Day 20/reports/day20-threat-hunting-report.md[m	
+[1m+++ b/Day 20/reports/day20-threat-hunting-report.md[m	
+[36m@@ -1,10 +1,10 @@[m
+[31m-# Day 20: Integrated Threat Hunting Report[m
+[32m+[m[32m﻿# Day 20: Integrated Threat Hunting Report[m
+ [m
+ ## Objective[m
+ Correlate Suricata EVE JSON logs with Zeek network logs using Community ID flow hashes.[m
+ [m
+ ## Findings[m
+ - **PCAP File:** `day20.pcap`[m
+[31m-- **Community ID:** `1:HxMkRMSXRcDEXn0KQrmp0iwucCw=`[m
+[31m-- **Matched Traffic:** DNS query and response sessions to `2.debian.pool.ntp.org`.[m
+[32m+[m[32m- **Community ID:** `1:qQZURsTvBl7+lXx5x83z0/kKpQA=`[m
+[32m+[m[32m- **Matched Traffic:** DNS query and response sessions to `example.com`.[m
+ - **Correlation Status:** Successfully mapped Suricata EVE alerts to corresponding session records in Zeek.[m

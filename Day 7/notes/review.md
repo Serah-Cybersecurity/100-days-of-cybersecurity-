@@ -158,3 +158,5 @@ Prior to initiating Python programming and log-parser development on Day 7, this
 1. How do we open, read, and parse structured text files line-by-line in Python?
 2. How do we use `try-except` blocks to safely handle missing files or malformed log lines?
 3. How can we build an automated script to count specific security events (like failed logins) from a dataset?
+
+```

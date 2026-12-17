@@ -1,91 +1,59 @@
-# Day 18: Network Security Monitoring & Intrusion Detection System (NIDS) Lab
+﻿# Day 18: Network Security Monitoring & Suricata Lab
 
 **Author:** Serah Mulwa  
+**Lab Date:** November 4, 2026 (INV-20261104-DNS-01)
 
-**Module:** Day 18 - Network Security Monitoring & Intrusion Detection  
+## Overview
 
----
+Hands-on lab covering Network Security Monitoring (NSM) concepts, DNS packet capture and inspection (	cpdump, dig, Wireshark), custom Suricata rule validation (suricata -T), offline PCAP replay (suricata -r against `pcap/dns-example.pcap`), `jq` inspection, a standard-library Python EVE summary script (`src/eve_summary.py`), and an investigation report (`reports/network-monitoring-investigation.md`).
 
-## Executive Overview
+## Key Artifacts
 
-This repository houses a comprehensive, portfolio-ready Network Security Monitoring (NSM) and Intrusion Detection System (IDS) practical project. 
+- `rules/local.rules` — Custom local rule (`sid:1000001`) matching `example.com` in `dns.query` (
+ocase).
+- `src/eve_summary.py` — Standard-library Python parser (`json`, `collections.Counter`, `pathlib`) summarizing newline-delimited EVE JSON events, alerts, severities, and malformed lines.
+- `reports/network-monitoring-investigation.md` — Lab investigation report documenting observed facts (8 packets / 936 bytes in capture; 17 EVE records and 4 alerts in the summarized run), unknowns, and detection limitations.
 
-The primary objective of this lab is to demonstrate end-to-end network traffic inspection: capturing live DNS protocol traffic, dissecting packet headers in Wireshark, authoring custom Suricata detection rules, replaying captures offline, parsing EVE JSON security telemetry, and building a custom Python log analysis automation tool.
+## Notes on Disk
 
-```
-+------------------+     +--------------------+     +-----------------------+
-|  tcpdump / PCAP  | --> | Suricata Engine    | --> | EVE JSON Telemetry    |
-| (Packet Capture) |     | (Local Rule: DNS)  |     | (output/eve.json)     |
-+------------------+     +--------------------+     +-----------------------+
-                                                                |
-                                                                v
-                                                    +-----------------------+
-                                                    | Python EVE Analyser   |
-                                                    | (src/eve_summary.py)  |
-                                                    +-----------------------+
-```
+- `notes/alert-triage.md`
+- `notes/detection-engineering.md`
+- `notes/eve-analyzer.md`
+- `notes/eve-json-telemetry.md`
+- `notes/ns-capture-lab.md`
+- `notes/nsm-architecture.md`
+- `notes/offline-analysis.md`
+- `notes/pcap-analysis.md`
+- `notes/suricata-rules.md`
+- `notes/suricata-rules-and-custom-signature.md`
+- `notes/suricata-usage-rules.md`
 
----
+## Screenshots on Disk
 
-## Repository Structure
+- `screenshots/custom-rule-alert-generation-fast-log.png`
+- `screenshots/custom-rule-configuration.png`
+- `screenshots/dig-dns-queries-generation.png`
+- `screenshots/environment-setup-and-audit.png`
+- `screenshots/interface-identification-and-tcpdump-start.png`
+- `screenshots/jq-eve-json-alert-matching.png`
+- `screenshots/jq-eve-json-dns-events-filter.png`
+- `screenshots/python-eve-summary-script-execution.png`
+- `screenshots/screenshot-2026-11-04-210243.png`
+- `screenshots/suricata-config-test-and-rules-dir.png`
+- `screenshots/suricata-config-test-successful.png`
+- `screenshots/suricata-custom-rule-syntax-test-passed.png`
+- `screenshots/suricata-environment-setup.png`
+- `screenshots/suricata-installation.png`
+- `screenshots/suricata-offline-output-directory-and-logs.png`
+- `screenshots/suricata-offline-pcap-replay.png`
+- `screenshots/suricata-offline-replay-and-jq-custom-fields.png`
+- `screenshots/suricata-output-logs-eve-json.png`
+- `screenshots/tcpdump-pcap-capture-verification.png`
+- `screenshots/wireshark-display-filter-dns-queries.png`
+- `screenshots/wireshark-dns-packet-overview.png`
+- `screenshots/wireshark-packet-details-and-transaction-id.png`
 
-```text
-day18-network-security-monitoring/
-│
-├── README.md                                    <- Master portfolio overview (this file)
-├── .gitignore                                   <- Protects sensitive PCAPs and raw logs
-│
-├── notes/                                       <- Core technical documentation
-│   ├── nsm-architecture.md                      <- IDS vs. IPS, NIDS vs. HIDS foundations
-│   ├── suricata-rules.md                        <- Custom rule syntax & signature engineering
-│   ├── pcap-analysis.md                         <- Wireshark packet analysis findings
-│   ├── offline-analysis.md                      <- Offline PCAP replay & EVE JSON telemetry
-│   ├── eve-analyzer.md                          <- Python EVE log analyzer documentation
-│   ├── detection-engineering.md                 <- Rule quality, tuning, & Suricata vs Zeek
-│   └── alert-triage.md                          <- SOC 5-stage alert triage framework
-│
-├── rules/
-│   └── local.rules                              <- Custom Suricata detection rule (SID: 1000001)
-│
-├── src/
-│   └── eve_summary.py                           <- Standalone Python EVE JSON log parser
-│
-├── reports/
-│   └── network-monitoring-investigation.md      <- Formal SOC incident triage report
-│
-└── screenshots/                                 <- Forensic evidence screenshots
-    ├── 131-suricata-version.png
-    ├── 141-wireshark-dns-packet-overview.png
-    ├── 144-suricata-custom-rule-syntax-test-passed.png
-    ├── 145-suricata-offline-output-directory-and-logs.png
-    ├── 146-jq-eve-json-alert-matching.png
-    └── 149-python-eve-summary-script-execution.png
-```
+## Scope & Limitations
 
----
-
-## Key Achievements & Technical Deliverables
-
-1. **Environment Setup & Audit:** Validated host NIDS deployment running Suricata `7.0.10` on Parrot Security OS.
-2. **Live Traffic Capture:** Captured raw DNS requests using `tcpdump` into `pcap/dns-example.pcap`.
-3. **Wireshark Deep Packet Inspection:** Analyzed transaction IDs, query types (`A`, `AAAA`), response flags, and hex payloads.
-4. **Signature Engineering:** Authored a local detection rule (`sid:1000001;`) targeting DNS queries for `example.com` and validated syntax via `suricata -T`.
-5. **Offline Analysis & Telemetry Generation:** Replayed PCAPs using `suricata -r`, generating structured `eve.json` telemetry.
-6. **Command-Line Telemetry Parsing:** Filtered alerts and protocol events using `jq`.
-7. **Python Automation Tool:** Developed a self-contained log parser (`src/eve_summary.py`) utilizing `json`, `collections.Counter`, and `pathlib.Path` with defensive exception handling (`try...except`).
-
----
-
-## Security & Privacy Considerations
-
-This repository adheres to operational security best practices. Raw packet captures (`*.pcap`), raw log files (`*.log`), and temporary outputs (`output/`) are excluded via `.gitignore` to prevent leaking private IP addresses or network metadata.
-
----
-
-## How to Run the Python Analyser
-
-To execute the Python EVE JSON analyzer against generated telemetry:
-
-```bash
-python3 src/eve_summary.py output/suricata/eve.json
-```
+- Executed in a local lab environment using controlled DNS traffic (`example.com`) rather than live enterprise production traffic.
+- A signature match or `eve_summary.py` count summarizes logged events; it does not prove malicious intent on its own or replace multi-source correlation, host/EDR telemetry, or encrypted DNS (DoH/DoT) visibility.

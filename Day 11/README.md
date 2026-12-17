@@ -38,7 +38,7 @@ This is a defensive learning exercise utilizing a controlled, synthetic dataset 
 * **Analyst Restraint:** Explicitly noted that while anomalies warrant review, available logs do not prove system compromise.
 
 ## Limitations
-The available synthetic dataset lacks full memory dumps, process execution tress, network PCAPs, and session IDs, which prevents definitive attribution or compromise confirmation.
+The available synthetic dataset lacks full memory dumps, process execution trees, network PCAPs, and session IDs, which prevents definitive attribution or compromise confirmation.
 
 ## Skills Demonstrated
 * Defensive security log analysis

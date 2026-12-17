@@ -1,4 +1,4 @@
-# Technical Note: Building a Python Suricata EVE JSON Log Analyser
+﻿# Technical Note: Building a Python Suricata EVE JSON Log Analyser
 
 **Author:** Serah Mulwa
 
@@ -6,7 +6,7 @@
 
 ## 1. Executive Summary
 
-In a live production environment, Suricata generates thousands of newline-delimited JSON records every minute inside its `eve.json` telemetry log. Manually reading through raw JSON event streams is inefficient and impractical for security analysts. 
+In local lab captures and offline PCAP replays (suricata -r), Suricata writes structured newline-delimited JSON records to eve.json, making scripted parsing (jq and src/eve_summary.py) much faster than reading raw JSON lines by hand.
 
 To bridge the gap between raw data collection and actionable insight, we built a standalone Python log analyser (`src/eve_summary.py`). This script parses Suricata’s EVE JSON output, handles malformed records gracefully using robust exception handling, tallies event frequencies, and prints an executive summary directly to the terminal.
 

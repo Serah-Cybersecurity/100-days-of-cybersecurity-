@@ -46,7 +46,7 @@ Because Suricata's `flow_id` and Zeek's `uid` are generated independently, direc
 
 ## 3. What is Community ID?
 
-Developed as an open standard by Corelight, **Community ID** is a canonical hashing algorithm that normalizes network flow metadata into a uniform string representation (e.g., `1:HxMkRMSXRcDEXn0KQrmp0iwucCw=`).
+Developed as an open standard by Corelight, **Community ID** is a canonical hashing algorithm that normalizes network flow metadata into a uniform string representation (e.g., `1:qQZURsTvBl7+lXx5x83z0/kKpQA=`).
 
 ```
                   SAME NETWORK FLOW
@@ -63,7 +63,7 @@ Developed as an open standard by Corelight, **Community ID** is a canonical hash
                      COMMUNITY ID
                           │
                           ▼
-             1:HxMkRMSXRcDEXn0KQrmp0iwucCw=
+             1:qQZURsTvBl7+lXx5x83z0/kKpQA=
                           │
                           ▼
                    CROSS-TOOL PIVOT
@@ -135,7 +135,7 @@ i: suricata: Configuration provided was successfully loaded. Exiting.
 
 ## 7. Operational Value in the SOC
 
-* **Rapid Pivoting:** Analysts can execute a single query (`community_id == "1:HxMkRMSXRcDEXn0KQrmp0iwucCw="`) to pull both the intrusion detection alert and the complete session metadata.
+* **Rapid Pivoting:** Analysts can execute a single query (`community_id == "1:qQZURsTvBl7+lXx5x83z0/kKpQA="`) to pull both the intrusion detection alert and the complete session metadata.
 * **Reduced Complexity:** Eliminates the need for cumbersome multi-field matching logic across separate log files.
 * **Automated Normalization:** Enables Python scripts and SIEM engines to stitch multi-vendor logs into a unified timeline effortlessly.
 

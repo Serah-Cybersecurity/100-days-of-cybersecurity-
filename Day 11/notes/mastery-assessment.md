@@ -71,7 +71,7 @@
    * *My Answer:* A security best practice stating that users, programs, and processes should be granted only the minimum necessary privileges required to perform their legitimate functions, reducing the potential blast radius of a security breach.
 
 4. What is the difference between a Python list and a dictionary?
-   * *My Answer:* A list is an ordered, mutable sequence of items indexed by integers. A dictionary is an collection of key-value pairs optimized for fast lookups using unique keys rather than numerical indexes.
+   * *My Answer:* A list is an ordered, mutable sequence of items indexed by integers. A dictionary is a collection of key-value pairs optimized for fast lookups using unique keys rather than numerical indexes.
 
 5. Why might a script use a loop when processing log entries?
    * *My Answer:* A loop allows a script to iterate automatically through large volumes of log lines line-by-line, applying parsing, filtering, or analytical logic without manual intervention.

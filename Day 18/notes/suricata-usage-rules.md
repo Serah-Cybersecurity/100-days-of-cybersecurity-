@@ -1,4 +1,4 @@
-# Technical Note: Suricata Rules, Pipeline Mechanics & Detection Engineering
+﻿# Technical Note: Suricata Rules, Pipeline Mechanics & Detection Engineering
 
 **Author:** Serah Mulwa  
 **Module:** Day 18 - Network Security Monitoring & Intrusion Detection  
@@ -24,7 +24,7 @@ When Suricata ingests live network frames or offline packet captures (PCAPs), it
 1. **Packet Capture (Acquire):** Ingests raw packets from a physical interface (`eth0`), a mirrored SPAN port, or an offline PCAP file (`suricata -r capture.pcap`).
 2. **Packet Decoding:** Strips away lower-layer wrappers, parsing Ethernet, IP (v4/v6), and transport headers (TCP/UDP/ICMP).
 3. **Flow Tracking:** Groups individual packets into bi-directional **flows** to track session state (e.g., confirming whether a TCP handshake completed rather than looking at isolated packets).
-4. **Protocol Identification (App-Layer):** Performs deep packet inspection (DPI) to identify the true application protocol. As analysts know, port numbers (e.g., port 443) can be spoofed or used for non-standard tunneling; DPI inspects actual payload signatures.
+4. **Protocol Identification (App-Layer):** Performs deep packet inspection (DPI) to identify the true application protocol. Because IP addresses can be spoofed and services can run on non-standard ports or tunnel over common ports, DPI helps inspect actual protocol behavior rather than relying on port numbers alone.
 5. **Rule Evaluation (Detection):** Compares the decoded, flow-tracked, and protocol-identified traffic against active rulesets (`suricata.rules` or custom `local.rules`).
 6. **Event Generation (Output):** Writes structured logs—most notably **EVE JSON** (`eve.json`)—recording alerts, connection metadata, and protocol events.
 

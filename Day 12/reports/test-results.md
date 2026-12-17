@@ -19,7 +19,7 @@ The automated PowerShell event log summary tool was executed against local Windo
 * **Total Records Collected:** `300` events successfully harvested across all queried channels.
 * **Error & Exception Handling:** All query blocks executed successfully to completion. No unhandled exceptions or access-denied warning messages were encountered during local log traversal.
 * **Output Artifact Generation:** The collected metadata was successfully compiled, sorted by timestamp, and exported locally to the `.gitignore`-protected directory:
-  `C:\WINDOWS\system32\day-12\private-output\event-metadata.csv`
+  `C:\Users\Admin\OneDrive\Documentos\PORTFOLIO\100-days-of-cybersecurity\Day 12\private-output\event-metadata.csv`
 
 ---
 

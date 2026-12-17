@@ -7,7 +7,7 @@
 ---
 
 ## 1. Overview & Purpose
-When building security automation tools in Python, writing functional code is only half the battle. As a security engineer, understanding *why* specific design choices were made is what separates a novice script from a production-grade utility. This document breaks down the key architectural decisions embedded inside `dns_analyzer.py`.
+When building security automation tools in Python, writing functional code is only half the battle. As a security engineer, understanding *why* specific design choices were made is practical design trade-offs in a security triage utility. This document breaks down the key architectural decisions embedded inside `dns_analyzer.py`.
 
 ---
 

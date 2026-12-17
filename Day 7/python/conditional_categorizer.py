@@ -13,7 +13,7 @@ def categorize_logins(failed_count):
     print("-" * 50)
 
 # --- BOUNDARY TESTING EXECUTION ---
-print("=== STARTING BOUNDARY TESTS ==-\n")
+print("=== STARTING BOUNDARY TESTS ===\n")
 
 # Test 1: Lower absolute boundary (0)
 categorize_logins(0)

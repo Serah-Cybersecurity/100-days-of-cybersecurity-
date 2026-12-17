@@ -23,8 +23,8 @@ The `pcap_summary.py` script bridges command-line packet extraction with statist
 ### Command Executed:
 ```bash
 cd ~/cybersecurity-journey
-chmod +x day-15/scripts/pcap_summary.py
-python3 day-15/scripts/pcap_summary.py day-15/lab/data/http_redirects.pcapng
+chmod +x scripts/pcap_summary.py
+python3 scripts/pcap_summary.py lab/data/http_redirects.pcapng
 ```
 ---
 

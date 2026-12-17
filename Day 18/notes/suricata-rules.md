@@ -1,4 +1,4 @@
-# Technical Note: Suricata Signature Anatomy & Detection Engineering
+﻿# Technical Note: Suricata Signature Anatomy & Detection Engineering
 
 **Author:** Serah  Mulwa
 
@@ -97,7 +97,7 @@ threshold:type <threshold|limit|both>, track <by_src|by_dst>, count <N>, seconds
 Targets suspicious DNS queries containing abnormally long or suspicious subdomains sent to external resolvers.
 
 ```suricata
-alert dns $HOME_NET any -> $EXTERNAL_NET 53 (msg:"LOCAL DISCOVERY Suspicious Long DNS Query - Potential Tunneling"; dns.query; content:"."; pcre:"/^[a-zA-Z0-9]{30,}\./"; classtype:bad-unknown; sid:1000002; rev:1;)
+# Example long-query tunneling rule (sid:1000002) for lab tuning study; primary lab rule is sid:1000001 in rules/local.rules:
 ```
 
 ### Example 2: Outbound SMB Exposure Detection Rule

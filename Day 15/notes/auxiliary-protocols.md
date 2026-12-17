@@ -61,5 +61,5 @@ For a Security Operations Centre (SOC) analyst, distinguishing standard infrastr
 ## 3. Key Portfolio & Job Market Takeaways
 
 1. **Baseline Awareness:** Normal networks generate continuous background noise from ARP, DHCP, ICMP, and NTP. An analyst must establish baseline parameters to avoid false positives.
-2. **Contextual Investigation:** A single SMB connection between two admin hosts may be routine maintenance, whereas a single workstation attempting SMB connections to 50 adjacent endpoints in 10 seconds indicates active network scanning or lateral movement.
+2. **Contextual Investigation:** A single SMB connection between two admin hosts may be routine maintenance, whereas a single workstation attempting SMB connections to 50 adjacent endpoints over a short window indicates active network scanning or lateral movement.
 3. **Forensic Evidence:** Network protocols provide immutable header data that corroborate or challenge host-based event log entries.

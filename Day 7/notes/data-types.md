@@ -36,3 +36,5 @@
 
 ## How This Applies in the Job Market:
 In a Security Operations Center (SOC), when parsing raw SIEM logs (from Splunk, ELK, or Microsoft Sentinel), logs are typically ingested as JSON objects (Python dictionaries). Extracting IP addresses (strings), event codes (integers), and alert statuses (booleans) requires absolute fluency in handling these exact Python data types.
+
+```

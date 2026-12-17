@@ -16,10 +16,10 @@ The objective of this report is to construct a rigorous, defensible chronologica
 
 | Normalized Timestamp (UTC) | Event Log Channel | Event ID | Category / Description | Session / Correlation Identifier | Verifiable Evidence & Record Reference |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **2026-10-31 09:11:47Z** | Security | **4624** | Successful Logon[cite: 2] | Logon ID: `0x3E7`[cite: 2] | Authenticated under `SYSTEM` (`NT AUTHORITY\SYSTEM`), Logon Type 5 (Service), initiated via `Advapi`. Record ID: `3313598`. |
-| **2026-10-31 09:16:48Z** | Security | **4688** | Process Creation[cite: 8] | Logon ID: `0x3E7` | Invocation of local executable telemetry under active process auditing. Record IDs: `3313969` through `3313978`. |
-| **2026-10-31 12:11:47Z** | Security | **4624** | Successful Logon[cite: 2] | Logon ID: `0x3E7`[cite: 2] | System-level service control manager background authentication routine. Record ID: `3313598`. |
-| **2026-10-31 12:16:48Z** | Security | **4688** | Process Creation[cite: 8] | Logon ID: `0x3E7` | Subsequent local process execution and command invocation auditing. Record IDs: `3313969` to `3313978`. |
+| **2026-10-31 09:11:47Z** | Security | **4624** | Successful Logon | Logon ID: `0x3E7` | Authenticated under `SYSTEM` (`NT AUTHORITY\SYSTEM`), Logon Type 5 (Service), initiated via `Advapi`. Record ID: `3313598`. |
+| **2026-10-31 09:16:48Z** | Security | **4688** | Process Creation | Logon ID: `0x3E7` | Invocation of local executable telemetry under active process auditing. Record IDs: `3313969` through `3313978`. |
+| **2026-10-31 12:11:47Z** | Security | **4624** | Successful Logon | Logon ID: `0x3E7` | System-level service control manager background authentication routine. Record ID: `3313598`. |
+| **2026-10-31 12:16:48Z** | Security | **4688** | Process Creation | Logon ID: `0x3E7` | Subsequent local process execution and command invocation auditing. Record IDs: `3313969` to `3313978`. |
 
 ---
 

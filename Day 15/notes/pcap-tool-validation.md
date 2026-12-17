@@ -2,7 +2,7 @@
 
 ## Overview
 
-In enterprise security engineering and SOC playbook automation, custom scripts must undergo systematic verification before deployment into production environments. A utility used during incident response must fail gracefully when encountering missing or corrupted input files and return precise operating system exit codes to orchestrators.
+In enterprise security engineering and SOC playbook automation, custom scripts must undergo systematic verification during lab and portfolio verification. A utility used during incident response must fail gracefully when encountering missing or corrupted input files and return precise operating system exit codes to orchestrators.
 
 This module documents the comprehensive 8-stage testing framework executed against `pcap_summary.py` on Parrot OS, establishing Python environment health, syntax integrity, low-level PCAP metadata verification via `capinfos`, cryptographic baselining, functional execution, and error handling.
 
@@ -28,7 +28,7 @@ This module documents the comprehensive 8-stage testing framework executed again
 ### 2.1 `capinfos` Header Extraction (Test 4)
 Executing `capinfos` against the primary exercise capture established the following physical and temporal baseline without processing higher-level protocol structures:
 
-* **Target File:** `day-15/lab/data/http_redirects.pcapng`
+* **Target File:** `lab/data/http_redirects.pcapng`
 * **File Type:** `Wireshark/... - pcapng`
 * **File Encapsulation:** `Ethernet`
 * **Packet Count:** `271`
@@ -48,6 +48,6 @@ To preserve the legal chain of custody and verify post-execution file integrity:
 
 ## 3. Key Learnings & SOC Automation Value
 
-1. **Non-Zero Exit Codes for SOAR Compatibility:** Returning `exit code 2` upon handling caught exceptions (`FileNotFoundError`, `RuntimeError`) allows Security Orchestration, Automation, and Response (SOAR) engines to catch pipeline failures cleanly rather than hanging on broken processes.
+1. **Non-Zero Exit Codes for Clean Exit Codes for Automation Pipelines:** Returning `exit code 2` upon handling caught exceptions (`FileNotFoundError`, `RuntimeError`) allows Security Orchestration, Automation, and Response (SOAR) engines to catch pipeline failures cleanly rather than hanging on broken processes.
 2. **Defensive Shell Execution:** Building command lists for `subprocess.run` without using `shell=True` ensures input filenames are safely treated as arguments rather than executable shell code.
 3. **Decoupled Verification:** Validating PCAP characteristics via `capinfos` independently of custom scripts ensures analysts can distinguish between tool bugs and raw data anomalies.

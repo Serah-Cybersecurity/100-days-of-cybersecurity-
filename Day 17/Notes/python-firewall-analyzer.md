@@ -8,7 +8,7 @@
 
 ## 1. Executive Summary
 
-As security operations scale, manual log inspection becomes unsustainable. Real-world Security Operations Center (SOC) analysts rely heavily on automation to triage security telemetry rapidly. This lab report documents the creation and execution of a production-grade Python script (`firewall_triage.py`) designed to ingest structured CSV firewall logs, validate IP addresses and port ranges using Python's standard library, aggregate actions, and flag repeated block patterns indicative of potential scans or brute-force attempts.
+As security operations scale, manual log inspection becomes unsustainable. Real-world Security Operations Center (SOC) analysts rely heavily on automation to triage security telemetry rapidly. This lab report documents the creation and execution of a standard-library Python firewall log triage script tested on synthetic CSV logs (`firewall_triage.py`) designed to ingest structured CSV firewall logs, validate IP addresses and port ranges using Python's standard library, aggregate actions, and flag repeated block patterns indicative of potential scans or brute-force attempts.
 
 ## 2. Synthetic Dataset & Schema Design
 

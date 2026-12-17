@@ -18,9 +18,9 @@ During this operational triage shift, a total of 3 security alerts were processe
 
 ## 3. Scope
 
-* **Ingested Telemetry:** `day-14/lab/data/alert-queue.jsonl` (SHA-256: `1fbf4499646a7428503e5ab7dc9bafd2e54ebe6648e74517522850e90dd075`)
-* **Context Reference:** `day-14/lab/data/case-context.md`
-* **Parsing Utilities:** Custom Python Queue Tool (`day-14/scripts/triage_queue.py`)
+* **Ingested Telemetry:** `lab/data/alert-queue.jsonl` (SHA-256: `1fbf4499646a7428503e5ab7dc9bafd2e54ebe6648e74517522850e90dd075`)
+* **Context Reference:** `lab/data/case-context.md`
+* **Parsing Utilities:** Custom Python Queue Tool (`scripts/triage_queue.py`)
 * **Target Systems:** `WIN-LAB-01`, `LINUX-LAB-01`
 * **Target User Accounts:** `analyst`, `operator`, `backup-agent`
 

@@ -16,7 +16,7 @@ A detection rule is an automated hypothesis: *"If specific indicators (X, Y, Z) 
 
 ## 2. The 8 Pillars of a Well-Designed Detection
 
-Writing a robust detection rule involves much more than throwing together a quick conditional statement. Every production-grade detection must address 8 critical design questions:
+Writing a robust detection rule involves much more than throwing together a quick conditional statement. Every structured lab detection must address 8 critical design questions:
 
 1. **What behavior are we trying to identify?** (e.g., credential stuffing, lateral movement via WMI, unauthorized persistence mechanism creation).
 2. **Which logs contain the necessary information?** (e.g., Windows Security Event ID 4625, Linux `/var/log/auth.log`, firewall traffic logs).

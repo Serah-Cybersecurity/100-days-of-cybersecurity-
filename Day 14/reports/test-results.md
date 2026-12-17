@@ -2,8 +2,8 @@
 
 **Date:** November 2, 2026  
 **Analyst:** Serah Kathini Mulwa (Tier 1 SOC Analyst)  
-**Target Script:** `day-14/scripts/triage_queue.py`  
-**Dataset:** `day-14/lab/data/alert-queue.jsonl`  
+**Target Script:** `scripts/triage_queue.py`  
+**Dataset:** `lab/data/alert-queue.jsonl`  
 **Test Status:** PASSED (100% Success Rate)
 
 ---
@@ -81,4 +81,4 @@ The script was also evaluated against edge cases and malformed schemas:
 
 ## 6. CONCLUSION & RECOMMENDATIONS
 
-The script `triage_queue.py` has passed all testing criteria and is approved for production integration into the Day 14 SOC workflow suite.
+The script `triage_queue.py` has passed all testing criteria and is verified for inclusion in the Day 14 SOC learning portfolio.

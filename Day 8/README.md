@@ -59,10 +59,10 @@ test_user failed logins: 3
 unknown_user failed logins: 2
 
 ### Testing & Validation
-~Implemented automated unit tests using Python's standard unittest framework (tests/test_auth_log_analyzer.py).
+- Implemented automated unit tests using Python's standard unittest framework (tests/test_auth_log_analyzer.py).
 
 
-~Command: python3 -m unittest discover -s tests -v
+- Command: python3 -m unittest discover -s tests -v
 
 Result: All test suites passed successfully with zero failures.
 
@@ -83,7 +83,7 @@ The script successfully parsed and aggregated authentication events from the tra
 
 -The dataset is entirely fictional.
 
--Source IP addresses belong to documentation-only IPv4 blocks (192.0.2.0/24).
+-Source IP addresses belong to documentation-only IPv4 blocks (192.0.2.0/24, 198.51.100.0/24, and 203.0.113.0/24).
 
 -The tool does not establish user identity, intent, or system compromise.
 

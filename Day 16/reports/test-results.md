@@ -6,7 +6,7 @@
 ---
 
 ## 1. Overview & Purpose
-This document records the verification and testing suite executed for the custom Python DNS traffic analysis utility (`dns_analyzer.py`). To ensure high reliability, fault tolerance, and accurate heuristic flagging in production environments, the script underwent seven distinct testing phases covering environment validation, baseline execution, argument threshold tuning, and error handling.
+This document records the verification and testing suite executed for the custom Python DNS traffic analysis utility (`dns_analyzer.py`). To ensure high reliability, fault tolerance, and accurate heuristic flagging during lab and portfolio verification, the script underwent seven distinct testing phases covering environment validation, baseline execution, argument threshold tuning, and error handling.
 
 ---
 

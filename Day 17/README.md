@@ -1,105 +1,34 @@
-# Day 17 — Network Control & Boundary Defence (DHCP, ARP, Routing, NAT, Firewalls, and Log Analysis)
+# Day 17 - Network Control & Boundary Defence
 
-**Author:** Serah Mulwa    
-**Date:** November 4, 2026  
-**Module:** Day 17 - Network Control & Boundary Defence  
+**Author:** Serah Mulwa
 
----
+## Overview
 
-## 1. Overview
-
-Day 17 bridges the gap between low-level packet observation (Day 15) and application-layer telemetry analysis (Day 16) by exploring the core infrastructure that dictates how network devices obtain identities, resolve neighbors, route packets, and enforce perimeter security boundaries. This project documents practical network configuration inventories, core theoretical breakdowns, packet journey mappings, firewall rule evaluation principles, and a custom Python firewall log analysis utility.
+Day 17 covers DHCP (DORA), ARP and neighbor states, routing tables and default gateways, NAT/PAT, stateful vs. stateless firewalls, ACL rule ordering, host firewall inspection (`Get-NetFirewallProfile`, `pfirewall.log`, `ufw`, `nftables`), Wireshark ARP/ICMP/DHCP packet inspection, and Python firewall log triage.
 
 ---
 
-## 2. Learning Objectives
+## 1. Hands-On Artifacts & CARL Summaries
 
-* **DHCP Mechanics:** Explain how devices obtain dynamic network configurations through the DORA (Discover, Offer, Request, Acknowledge) process and troubleshoot lease failures.
-* **ARP Resolution:** Understand how IPv4 devices discover local MAC addresses and examine local ARP cache tables.
-* **Routing & Gateways:** Identify system default gateways and trace packet path selection across subnets using routing tables.
-* **NAT Operations:** Explain how private RFC 1918 addresses are translated via SNAT, DNAT, and PAT for external communication.
-* **Firewalls & ACLs:** Distinguish between stateful and stateless packet filtering, evaluate sequential access control lists (ACLs), and understand implicit deny rules.
-* **Network Troubleshooting:** Apply a methodical, bottom-up troubleshooting methodology to isolate addressing, neighbor-resolution, and routing problems.
-* **Log Analysis & Automation:** Build and test a custom Python script to ingest, parse, and analyze firewall event logs.
+### A. Python Firewall Log Triage & Investigation Report
+* **Artifacts:** `scripts/firewall_triage.py`, `lab/data/sample_firewall_events.csv`, `reports/firewall-investigation.md`
+* **Scoping Note:** `firewall_triage.py` is a standard-library Python firewall log triage script tested on synthetic CSV logs (`sample_firewall_events.csv`). Repeated `DENY`/`DROP` blocks are investigative leads that still need rule IDs, NAT context, and endpoint/identity telemetry to interpret fully.
+* **CARL Summary:** Manual review of firewall allow/deny logs slows initial triage when spotting repeated blocked connection patterns. I wrote `firewall_triage.py` using Python's standard library to validate 10-column CSV rows, IP addresses, protocols, actions, and ports (`0`�`65535`), count verdicts, and flag repeated `DENY`/`DROP` patterns (`>= 3` records) on synthetic data, then documented `INV-2026-1103-01` (`3` inbound `TCP/3389` blocks from `203.0.113.50` to `192.0.2.10` and a blocked outbound `TCP/445` attempt). This reinforced separating confirmed facts from interpretations and documenting missing rule IDs, NAT mappings, and endpoint/identity telemetry.
 
----
-
-## 3. Environment & Tools
-
-* **Host Operating System:** Windows / Linux Mint Base
-* **Virtualization:** Oracle VirtualBox
-* **Guest Operating System:** Parrot Security OS
-* **Network Utilities:** `ip`, `route`, `arp`, `ping`, `traceroute`, `iptables`
-* **Programming Language:** Python 3 (Standard Library: `argparse`, `json`, `ipaddress`, `pathlib`, `collections`)
+### B. ARP, Routing, Wireshark & Host Firewall Labs
+* **Artifacts:** `notes/arp-routing-investigation.md`, `notes/wireshark-packet-analysis.md`, `notes/firewall-inspection.md`, `notes/network-inventory.md`, `screenshots/`
+* **CARL Summary:** Verifying how local frames cross a boundary and how host firewalls log traffic requires direct observation rather than relying on theory alone. I inspected `ip route` and `ip neigh` (`10.0.2.2` transitioning from `STALE` to `REACHABLE` after a ping), filtered ARP/ICMP/DHCP traffic in Wireshark on `enp0s3`, and inspected Windows Firewall profiles/`pfirewall.log` (after elevating privileges) alongside Linux `ufw` and `nftables`. This strengthened my ability to verify baseline states, permissions, and evidence boundaries before making changes.
 
 ---
 
-## 4. Directory Structure
+## 2. Core Theory & Supporting Training
 
-```text
-day-17/
-├── README.md
-├── notes/
-│   ├── network-inventory.md
-│   ├── core-networking-theory.md
-│   └── firewall-fundamentals.md
-├── diagrams/
-│   └── packet-journey.md
-├── lab/
-│   └── data/
-│       └── firewall-events.log
-├── scripts/
-│   └── firewall_analyzer.py
-├── reports/
-│   ├── firewall-investigation-report.md
-│   └── test-results.md
-├── tests/
-└── screenshots/
-```
+* **Core Reference Notes:** `notes/core-networking-theory.md` and `notes/firewall-fundamentals.md`.
+* **Supporting Training:** Hands-on lab exercises with `ip`, `ping`, `ufw`, `nftables`, PowerShell firewall cmdlets, Wireshark, and networking fundamentals.
 
 ---
 
-## 5. Main Project: Python Firewall Log Analyzer
+## 3. Scope & Limitations
 
-To automate the detection of suspicious network traffic, I developed `firewall_analyzer.py`. This utility reads raw firewall syslog streams, validates event records, groups activity by source and destination IPs, counts `DROP` versus `ALLOW` verdicts, identifies top communicating ports, and flags hosts exhibiting high-frequency dropped connection attempts or potential scanning behavior.
-
----
-
-## 6. Testing & Validation
-
-The firewall log analyzer underwent rigorous unit and integration testing covering:
-* Successful ingestion of synthetic firewall event logs (`firewall-events.log`).
-* Error handling for missing input files (returning operational exit code `2`).
-* Resilience against malformed log lines and corrupt entries without script termination.
-* Command-line argument flexibility for custom drop-threshold tuning.
-
----
-
-## 7. Findings & Summary
-
-Offline analysis of synthetic firewall telemetry successfully categorized traffic flows, identified routine inbound/outbound service allowances, and isolated blocked drop events. The findings emphasize that firewall drop logs serve as crucial investigative leads for detecting unauthorized egress, port scans, or misconfigured application traffic.
-
----
-
-## 8. Limitations
-
-* The dataset utilized for this analysis is synthetic and educational.
-* Heuristic log parsing provides visibility into logged firewall verdicts but lacks live stateful socket inspection or endpoint process attribution.
-
----
-
-## 9. Skills Demonstrated
-
-* Network configuration and interface inventory management across operating systems.
-* Low-level troubleshooting of DHCP, ARP, routing tables, and NAT translations.
-* Security boundary analysis, firewall rule auditing, and ACL evaluation.
-* Python-based log parsing, exception handling, and automated security reporting.
-
----
-
-## 10. References & Resources
-
-* IETF RFC 791 / RFC 1918 (Internet Protocol & Private Address Space)
-* IETF RFC 2131 (Dynamic Host Configuration Protocol)
-* NIST Special Publication 800-41 (Guidelines on Firewalls and Firewall Policy)
-* Cisco Networking Academy Fundamentals
+* **Synthetic & Lab Environment:** Triage runs were performed on synthetic CSV data and local lab VMs rather than live production traffic.
+* **Missing Context:** Firewall verdicts alone lack rule IDs, full NAT translation state, and endpoint process or user/identity telemetry.

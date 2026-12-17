@@ -1,4 +1,4 @@
-import json
+﻿import json
 import sys
 
 from collections import Counter
@@ -68,7 +68,8 @@ def analyse_eve_file(path: Path):
 
                 alert_count += 1
 
-                alert = event.get("alert") or {}
+                raw_alert = event.get("alert")
+                alert = raw_alert if isinstance(raw_alert, dict) else {}
 
                 signature = alert.get(
                     "signature",
@@ -175,3 +176,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

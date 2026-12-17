@@ -1,4 +1,4 @@
-# Technical Note: Offline PCAP Analysis & EVE JSON Telemetry Parsing
+﻿# Technical Note: Offline PCAP Analysis & EVE JSON Telemetry Parsing
 
 **Author:** Serah Mulwa
 
@@ -6,7 +6,7 @@
 
 ## 1. Executive Summary
 
-In enterprise environments, security analysts rarely inspect raw network packets in real-time for historical investigations. Instead, sensors record packet captures (`.pcap`) and feed them into detection engines like Suricata for offline analysis. 
+During incident investigation and lab analysis, analysts frequently record packet captures (.pcap) and replay them offline through engines like Suricata (suricata -r) to test detection logic reproducibly.
 
 This technical note documents our hands-on execution of offline packet replay (`-r`), the generation of structured Extensible Event Format (EVE) JSON logs (`eve.json`), and the use of command-line tools like `jq` to parse and extract specific security alerts.
 

@@ -23,7 +23,7 @@ When ingesting synthetic datasets (such as `events.jsonl`) into a Splunk instanc
 
 1. **Access Data Ingestion:** Open the Splunk Web interface and navigate to **Settings** > **Add Data**.
 2. **Select Upload Method:** Choose **Upload** to ingest files directly from your local workstation.
-3. **Select Source File:** Browse to and select `day-13/lab/data/events.jsonl`.
+3. **Select Source File:** Browse to and select `lab/data/events.jsonl`.
 4. **Source Format Parsing:** Inspect the data preview panel. Explicitly set the source format to **JSON** (`_json`) to ensure Splunk automatically extracts key-value pairs (e.g., `username`, `src_ip`, `event_id`) into indexed fields during ingestion.
 5. **Index Allocation:** Assign the dataset to the `main` index (or a dedicated laboratory index such as `sec_lab`).
 6. **Submit & Review:** Confirm settings and proceed to the Search & Reporting application.

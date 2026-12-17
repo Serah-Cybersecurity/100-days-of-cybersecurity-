@@ -1,4 +1,4 @@
-# Practical Lab Guide: DNS Traffic Capture & Offline Suricata Analysis
+﻿# Practical Lab Guide: DNS Traffic Capture & Offline Suricata Analysis
 
 **Author:** Serah Mulwa
 
@@ -74,7 +74,7 @@ sudo suricata -c /etc/suricata/suricata.yaml -r pcap/dns-example.pcap -l output/
 To ensure our traffic triggers an alert, we added a custom rule to `/var/lib/suricata/rules/suricata.rules`:
 
 ```text
-alert udp any any -> any 53 (msg:"DNS Query Detected"; sid:1000002; rev:1;)
+# Example broad UDP/53 rule used during initial lab testing (distinct from rules/local.rules sid:1000001):
 ```
 
 After re-running the capture through Suricata, we inspected the generated alert log (`output/fast.log`):

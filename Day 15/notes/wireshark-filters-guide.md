@@ -71,7 +71,7 @@ Ports identify specific network services.
 
 ## 4. Advanced Behavioral & Investigative Filters
 
-Elite SOC analysts combine operators (`&&`, `||`, `!`) to hunt for specific security anomalies:
+Experienced SOC analysts combine operators (`&&`, `||`, `!`) to hunt for specific security anomalies:
 
 ### A. Examining TCP Connection Establishment (SYN Scans / Inits)
 ```text

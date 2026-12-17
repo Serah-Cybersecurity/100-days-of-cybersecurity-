@@ -35,7 +35,7 @@ Events were ingested via a custom Python parsing engine (`mini_siem.py`), valida
 - **Limitations:** Proximity in time and shared IP do not automatically prove a direct causal relationship between the network denial and the subsequent Windows logon success.
 
 ### Finding 3: Privilege-related activity
-- **Observation:** A Windows privilege assignment event (Event ID `4672`) and process creation event (Event ID `4688`, `notepad.exe`) were recorded for user `analyst` at 08:10 and 08:05 respectively.
+- **Observation:** A Windows privilege assignment event (Event ID `4672`) and process creation event (Event ID `4688`, `notepad.exe`) were recorded for user `analyst` at 08:04:10+03:00 and 08:05:00+03:00 respectively.
 - **Interpretation:** Indicates post-logon activity and special privileges assigned to the session.
 - **Limitations:** Routine administrative actions or user startup tasks can trigger identical process creation events; additional endpoint telemetry is required to rule out malicious execution.
 

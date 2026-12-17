@@ -49,4 +49,4 @@ No suspicious high-frequency DNS failure spikes or DGA-like random domain failur
 * **Cipher Suite:** `TLS_AES_256_GCM_SHA384`
 
 ### Visibility Limitations & Conclusion:
-While Zeek `ssl.log` confirms the target server domain/IP and validates that strong modern encryption (TLS 1.3 with AES-256-GCM) was negotiated, **packet content payloads and HTTP GET/POST parameters remain fully encrypted**. To inspect payload contents, organizations must deploy endpoint detection and response (EDR) agents or inline SSL/TLS decryption proxies.y
+While Zeek `ssl.log` confirms the target server domain/IP and validates that strong modern encryption (TLS 1.3 with AES-256-GCM) was negotiated, **packet content payloads and HTTP GET/POST parameters remain fully encrypted**. To inspect payload contents, organizations must deploy endpoint detection and response (EDR) agents or inline SSL/TLS decryption proxies

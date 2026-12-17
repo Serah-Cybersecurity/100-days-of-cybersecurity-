@@ -25,7 +25,7 @@ The primary goals were to:
 
 ## 3. Scope
 
-* **Target Artifact:** `day-15/lab/data/http_redirects.pcapng`
+* **Target Artifact:** `lab/data/http_redirects.pcapng`
 * **Capture Source:** Local loopback network interface (`127.0.0.1` / `lo`).
 * **Authorization & Environment:** The investigation was conducted within an isolated lab environment on Parrot OS using authorized practice capture files provided for network security training. No live network sniffing or unauthorized packet extraction was performed.
 

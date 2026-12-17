@@ -7,7 +7,7 @@
 
 ## 1. Executive Summary
 
-This report documents the rigorous test validation suite executed for the custom Python Mini-SIEM event correlation engine (`day-13/scripts/mini_siem.py`). The objective of this testing suite is to verify schema parsing accuracy, timestamp normalization, IP validation, sliding-window correlation logic, and error-handling resilience under malformed or missing input conditions.
+This report documents the rigorous test validation suite executed for the custom Python Mini-SIEM event correlation engine (`scripts/mini_siem.py`). The objective of this testing suite is to verify schema parsing accuracy, timestamp normalization, IP validation, sliding-window correlation logic, and error-handling resilience under malformed or missing input conditions.
 
 ---
 
@@ -28,7 +28,7 @@ This report documents the rigorous test validation suite executed for the custom
 * **Objective:** Ensure the Python script is free of syntax errors, indentation faults, or import failures prior to execution.
 * **Command Executed:**
   ```bash
-  python3 -m py_compile day-13/scripts/mini_siem.py
+  python3 -m py_compile scripts/mini_siem.py
   ```
 * **Observed Output:** Compiled successfully without syntax errors or stderr warnings.
 * **Status:** **PASSED**
@@ -39,7 +39,7 @@ This report documents the rigorous test validation suite executed for the custom
 * **Objective:** Ingest the 11-record synthetic multi-source dataset (`events.jsonl`) and verify event categorization and correlation logic.
 * **Command Executed:**
   ```bash
-  python3 day-13/scripts/mini_siem.py day-13/lab/data/events.jsonl
+  python3 scripts/mini_siem.py lab/data/events.jsonl
   ```
 * **Expected vs. Observed Results:**
   * **Valid Events Ingested:** `11`
@@ -62,7 +62,7 @@ This report documents the rigorous test validation suite executed for the custom
 * **Objective:** Test detection sensitivity by increasing the required consecutive failure threshold from 3 to 4.
 * **Command Executed:**
   ```bash
-  python3 day-13/scripts/mini_siem.py --threshold 4 day-13/lab/data/events.jsonl
+  python3 scripts/mini_siem.py --threshold 4 lab/data/events.jsonl
   ```
 * **Observed Output:** The review candidate disappeared ("*No candidates matched the configured rule*") because the dataset only contains 3 failed attempts for that IP address.
 * **Status:** **PASSED** *(Proves threshold tuning correctly prevents false positives when sensitivity is raised).*
@@ -73,7 +73,7 @@ This report documents the rigorous test validation suite executed for the custom
 * **Objective:** Test temporal sliding-window sensitivity by shortening the allowed failure window from 10 minutes to 2 minutes.
 * **Command Executed:**
   ```bash
-  python3 day-13/scripts/mini_siem.py --threshold 3 --window-minutes 2 day-13/lab/data/events.jsonl
+  python3 scripts/mini_siem.py --threshold 3 --window-minutes 2 lab/data/events.jsonl
   ```
 * **Observed Output:** The brute-force pattern was successfully evaluated under stricter temporal bounds.
 * **Status:** **PASSED** *(Proves time-window constraints operate correctly).*
@@ -84,7 +84,7 @@ This report documents the rigorous test validation suite executed for the custom
 * **Objective:** Verify that the script handles missing log files gracefully without crashing or throwing unhandled Python tracebacks.
 * **Command Executed:**
   ```bash
-  python3 day-13/scripts/mini_siem.py day-13/lab/data/missing.jsonl
+  python3 scripts/mini_siem.py day-13/lab/data/missing.jsonl
   echo $?
   ```
 * **Observed Output:** 
@@ -98,11 +98,11 @@ This report documents the rigorous test validation suite executed for the custom
 * **Objective:** Ensure corrupted log records do not crash the parser engine.
 * **Test Fixture Creation:**
   ```bash
-  printf '%s\n' '{"timestamp": broken' > day-13/tests/malformed.jsonl
+  printf '%s\n' '{"timestamp": broken' > tests/malformed.jsonl
   ```
 * **Command Executed:**
   ```bash
-  python3 day-13/scripts/mini_siem.py day-13/tests/malformed.jsonl
+  python3 scripts/mini_siem.py tests/malformed.jsonl
   ```
 * **Observed Output:** 
   * Warning captured on line 1: `WARNING line 1: Expecting value: line 1 column 15 (char 14)`

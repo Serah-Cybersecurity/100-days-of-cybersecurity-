@@ -50,7 +50,7 @@ Verified via a formal 7-step test suite covering version checks, compilation, st
 
 ## Limitations
 
-This tool is an educational log analysis and correlation engine. It is **not** a production-grade enterprise SIEM, automated malware scanner, or active intrusion prevention system (IPS). Results depend entirely on log quality, schema consistency, and threshold tuning.
+This tool is an educational log analysis and correlation engine. It is **not** a structured lab enterprise SIEM, automated malware scanner, or active intrusion prevention system (IPS). Results depend entirely on log quality, schema consistency, and threshold tuning.
 
 ## What I learned
 

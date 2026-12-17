@@ -25,7 +25,7 @@ Without Sigma, if a new ransomware variant emerges, you would have to write, tes
 
 ## 3. Anatomy of a Sigma Rule
 
-Every production-grade Sigma rule is divided into structured blocks. Let's examine the structure of our starter Windows failed logon rule:
+Every structured lab Sigma rule is divided into structured blocks. Let's examine the structure of our starter Windows failed logon rule:
 
 ```yaml
 title: Windows Failed Logon Event
